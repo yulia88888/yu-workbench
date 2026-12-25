@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "gen": "2026-12-25T11:57:08+08:00",
+  "gen": "2026-12-25T23:21:47+08:00",
   "topics": [
     {
       "id": "抖音-t0",
@@ -446,15 +446,191 @@
       "id": "快手-t0",
       "platform": "快手",
       "cat": "情绪共鸣",
-      "title": "大主宰年番3开播",
+      "title": "两办印发2027年双节工作通知",
       "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
       "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD"
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5"
     },
     {
       "id": "快手-t1",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "蒙古国11省遭遇白灾",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE"
+    },
+    {
+      "id": "快手-t2",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "商务部2027年将推动消费扩容提质",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%95%86%E5%8A%A1%E9%83%A82027%E5%B9%B4%E5%B0%86%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E5%95%86%E5%8A%A1%E9%83%A82027%E5%B9%B4%E5%B0%86%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%95%86%E5%8A%A1%E9%83%A82027%E5%B9%B4%E5%B0%86%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8"
+    },
+    {
+      "id": "快手-t3",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "快手热点记忆2026",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%BF%AB%E6%89%8B%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E5%BF%AB%E6%89%8B%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%BF%AB%E6%89%8B%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026"
+    },
+    {
+      "id": "快手-t4",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "我再也不愿见你在27年疲惫",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB"
+    },
+    {
+      "id": "快手-t5",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "用一篇长文好好告别2026",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%A5%BD%E5%A5%BD%E5%91%8A%E5%88%AB2026&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%A5%BD%E5%A5%BD%E5%91%8A%E5%88%AB2026",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%A5%BD%E5%A5%BD%E5%91%8A%E5%88%AB2026"
+    },
+    {
+      "id": "快手-t6",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "晒一晒你的快手2026年度回忆",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%99%92%E4%B8%80%E6%99%92%E4%BD%A0%E7%9A%84%E5%BF%AB%E6%89%8B2026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%99%92%E4%B8%80%E6%99%92%E4%BD%A0%E7%9A%84%E5%BF%AB%E6%89%8B2026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%99%92%E4%B8%80%E6%99%92%E4%BD%A0%E7%9A%84%E5%BF%AB%E6%89%8B2026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86"
+    },
+    {
+      "id": "快手-t7",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "救火大学生感谢快手老铁",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%95%91%E7%81%AB%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%84%9F%E8%B0%A2%E5%BF%AB%E6%89%8B%E8%80%81%E9%93%81&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%95%91%E7%81%AB%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%84%9F%E8%B0%A2%E5%BF%AB%E6%89%8B%E8%80%81%E9%93%81",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%95%91%E7%81%AB%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%84%9F%E8%B0%A2%E5%BF%AB%E6%89%8B%E8%80%81%E9%93%81"
+    },
+    {
+      "id": "快手-t8",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "龚杨杰给小铁写了一封长信",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E9%BE%9A%E6%9D%A8%E6%9D%B0%E7%BB%99%E5%B0%8F%E9%93%81%E5%86%99%E4%BA%86%E4%B8%80%E5%B0%81%E9%95%BF%E4%BF%A1&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E9%BE%9A%E6%9D%A8%E6%9D%B0%E7%BB%99%E5%B0%8F%E9%93%81%E5%86%99%E4%BA%86%E4%B8%80%E5%B0%81%E9%95%BF%E4%BF%A1",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E9%BE%9A%E6%9D%A8%E6%9D%B0%E7%BB%99%E5%B0%8F%E9%93%81%E5%86%99%E4%BA%86%E4%B8%80%E5%B0%81%E9%95%BF%E4%BF%A1"
+    },
+    {
+      "id": "快手-t9",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "中国经济为世界注入稳定力量",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F"
+    },
+    {
+      "id": "快手-t10",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "下载养老APP领取高额养老金不实",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%B8%8B%E8%BD%BD%E5%85%BB%E8%80%81APP%E9%A2%86%E5%8F%96%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8D%E5%AE%9E&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E4%B8%8B%E8%BD%BD%E5%85%BB%E8%80%81APP%E9%A2%86%E5%8F%96%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8D%E5%AE%9E",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E8%BD%BD%E5%85%BB%E8%80%81APP%E9%A2%86%E5%8F%96%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E4%B8%8D%E5%AE%9E"
+    },
+    {
+      "id": "快手-t11",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "深圳警方通报女子高坠事件",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B7%B1%E5%9C%B3%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E5%A5%B3%E5%AD%90%E9%AB%98%E5%9D%A0%E4%BA%8B%E4%BB%B6&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%B7%B1%E5%9C%B3%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E5%A5%B3%E5%AD%90%E9%AB%98%E5%9D%A0%E4%BA%8B%E4%BB%B6",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%B7%B1%E5%9C%B3%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E5%A5%B3%E5%AD%90%E9%AB%98%E5%9D%A0%E4%BA%8B%E4%BB%B6"
+    },
+    {
+      "id": "快手-t12",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "伊朗宣布澳大利亚海军为恐怖组织",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BC%8A%E6%9C%97%E5%AE%A3%E5%B8%83%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%B5%B7%E5%86%9B%E4%B8%BA%E6%81%90%E6%80%96%E7%BB%84%E7%BB%87&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E5%AE%A3%E5%B8%83%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%B5%B7%E5%86%9B%E4%B8%BA%E6%81%90%E6%80%96%E7%BB%84%E7%BB%87",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%BC%8A%E6%9C%97%E5%AE%A3%E5%B8%83%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%B5%B7%E5%86%9B%E4%B8%BA%E6%81%90%E6%80%96%E7%BB%84%E7%BB%87"
+    },
+    {
+      "id": "快手-t13",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "杏鲍菇小猫",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%9D%8F%E9%B2%8D%E8%8F%87%E5%B0%8F%E7%8C%AB&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%9D%8F%E9%B2%8D%E8%8F%87%E5%B0%8F%E7%8C%AB",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%9D%8F%E9%B2%8D%E8%8F%87%E5%B0%8F%E7%8C%AB"
+    },
+    {
+      "id": "快手-t14",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "轩姐12.26直播跳轩姐摇2",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%BD%A9%E5%A7%9012.26%E7%9B%B4%E6%92%AD%E8%B7%B3%E8%BD%A9%E5%A7%90%E6%91%872&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E8%BD%A9%E5%A7%9012.26%E7%9B%B4%E6%92%AD%E8%B7%B3%E8%BD%A9%E5%A7%90%E6%91%872",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E8%BD%A9%E5%A7%9012.26%E7%9B%B4%E6%92%AD%E8%B7%B3%E8%BD%A9%E5%A7%90%E6%91%872"
+    },
+    {
+      "id": "快手-t15",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "79岁老太掉纸巾被罚150英镑",
+      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
+      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=79%E5%B2%81%E8%80%81%E5%A4%AA%E6%8E%89%E7%BA%B8%E5%B7%BE%E8%A2%AB%E7%BD%9A150%E8%8B%B1%E9%95%91&rankType=1",
+      "dy_link": "https://www.douyin.com/search/79%E5%B2%81%E8%80%81%E5%A4%AA%E6%8E%89%E7%BA%B8%E5%B7%BE%E8%A2%AB%E7%BD%9A150%E8%8B%B1%E9%95%91",
+      "bz_link": "https://search.bilibili.com/all?keyword=79%E5%B2%81%E8%80%81%E5%A4%AA%E6%8E%89%E7%BA%B8%E5%B7%BE%E8%A2%AB%E7%BD%9A150%E8%8B%B1%E9%95%91"
+    },
+    {
+      "id": "快手-t16",
+      "platform": "快手",
+      "cat": "情绪共鸣",
+      "title": "毛主席一生最大的爱好是读书",
+      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
+      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%AF%9B%E4%B8%BB%E5%B8%AD%E4%B8%80%E7%94%9F%E6%9C%80%E5%A4%A7%E7%9A%84%E7%88%B1%E5%A5%BD%E6%98%AF%E8%AF%BB%E4%B9%A6&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%AF%9B%E4%B8%BB%E5%B8%AD%E4%B8%80%E7%94%9F%E6%9C%80%E5%A4%A7%E7%9A%84%E7%88%B1%E5%A5%BD%E6%98%AF%E8%AF%BB%E4%B9%A6",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%AF%9B%E4%B8%BB%E5%B8%AD%E4%B8%80%E7%94%9F%E6%9C%80%E5%A4%A7%E7%9A%84%E7%88%B1%E5%A5%BD%E6%98%AF%E8%AF%BB%E4%B9%A6"
+    },
+    {
+      "id": "快手-t17",
       "platform": "快手",
       "cat": "情绪共鸣",
       "title": "高速救火大学生捐出奖金",
@@ -465,202 +641,26 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%8D%90%E5%87%BA%E5%A5%96%E9%87%91"
     },
     {
-      "id": "快手-t2",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "中国经济为世界注入稳定力量",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%BA%E4%B8%96%E7%95%8C%E6%B3%A8%E5%85%A5%E7%A8%B3%E5%AE%9A%E5%8A%9B%E9%87%8F"
-    },
-    {
-      "id": "快手-t3",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "石谋军任黑龙江省政府党组书记",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%9F%B3%E8%B0%8B%E5%86%9B%E4%BB%BB%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E6%94%BF%E5%BA%9C%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E7%9F%B3%E8%B0%8B%E5%86%9B%E4%BB%BB%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E6%94%BF%E5%BA%9C%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E7%9F%B3%E8%B0%8B%E5%86%9B%E4%BB%BB%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E6%94%BF%E5%BA%9C%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0"
-    },
-    {
-      "id": "快手-t4",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "官方通报村支书被情人举报出轨",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8"
-    },
-    {
-      "id": "快手-t5",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "俄罗斯宣布对日反制",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6"
-    },
-    {
-      "id": "快手-t6",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "2026吃出幸福感",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=2026%E5%90%83%E5%87%BA%E5%B9%B8%E7%A6%8F%E6%84%9F&rankType=1",
-      "dy_link": "https://www.douyin.com/search/2026%E5%90%83%E5%87%BA%E5%B9%B8%E7%A6%8F%E6%84%9F",
-      "bz_link": "https://search.bilibili.com/all?keyword=2026%E5%90%83%E5%87%BA%E5%B9%B8%E7%A6%8F%E6%84%9F"
-    },
-    {
-      "id": "快手-t7",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "我再也不愿见你在27年疲惫",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB"
-    },
-    {
-      "id": "快手-t8",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "提前解锁2027跨年文案",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%8F%90%E5%89%8D%E8%A7%A3%E9%94%812027%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%8F%90%E5%89%8D%E8%A7%A3%E9%94%812027%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%8F%90%E5%89%8D%E8%A7%A3%E9%94%812027%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88"
-    },
-    {
-      "id": "快手-t9",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "河南失联20余天女孩已无生命体征",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B2%B3%E5%8D%97%E5%A4%B1%E8%81%9420%E4%BD%99%E5%A4%A9%E5%A5%B3%E5%AD%A9%E5%B7%B2%E6%97%A0%E7%94%9F%E5%91%BD%E4%BD%93%E5%BE%81&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%B2%B3%E5%8D%97%E5%A4%B1%E8%81%9420%E4%BD%99%E5%A4%A9%E5%A5%B3%E5%AD%A9%E5%B7%B2%E6%97%A0%E7%94%9F%E5%91%BD%E4%BD%93%E5%BE%81",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%B2%B3%E5%8D%97%E5%A4%B1%E8%81%9420%E4%BD%99%E5%A4%A9%E5%A5%B3%E5%AD%A9%E5%B7%B2%E6%97%A0%E7%94%9F%E5%91%BD%E4%BD%93%E5%BE%81"
-    },
-    {
-      "id": "快手-t10",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "网传校外培训退费公告图片系伪造",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%BD%91%E4%BC%A0%E6%A0%A1%E5%A4%96%E5%9F%B9%E8%AE%AD%E9%80%80%E8%B4%B9%E5%85%AC%E5%91%8A%E5%9B%BE%E7%89%87%E7%B3%BB%E4%BC%AA%E9%80%A0&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E7%BD%91%E4%BC%A0%E6%A0%A1%E5%A4%96%E5%9F%B9%E8%AE%AD%E9%80%80%E8%B4%B9%E5%85%AC%E5%91%8A%E5%9B%BE%E7%89%87%E7%B3%BB%E4%BC%AA%E9%80%A0",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E7%BD%91%E4%BC%A0%E6%A0%A1%E5%A4%96%E5%9F%B9%E8%AE%AD%E9%80%80%E8%B4%B9%E5%85%AC%E5%91%8A%E5%9B%BE%E7%89%87%E7%B3%BB%E4%BC%AA%E9%80%A0"
-    },
-    {
-      "id": "快手-t11",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "赵琳的探险日记3开播",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%B5%B5%E7%90%B3%E7%9A%84%E6%8E%A2%E9%99%A9%E6%97%A5%E8%AE%B03%E5%BC%80%E6%92%AD&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E8%B5%B5%E7%90%B3%E7%9A%84%E6%8E%A2%E9%99%A9%E6%97%A5%E8%AE%B03%E5%BC%80%E6%92%AD",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E8%B5%B5%E7%90%B3%E7%9A%84%E6%8E%A2%E9%99%A9%E6%97%A5%E8%AE%B03%E5%BC%80%E6%92%AD"
-    },
-    {
-      "id": "快手-t12",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "两办印发2027年双节工作通知",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%A4%E5%8A%9E%E5%8D%B0%E5%8F%912027%E5%B9%B4%E5%8F%8C%E8%8A%82%E5%B7%A5%E4%BD%9C%E9%80%9A%E7%9F%A5"
-    },
-    {
-      "id": "快手-t13",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "日本列车脱轨后恢复作业画面",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%97%A5%E6%9C%AC%E5%88%97%E8%BD%A6%E8%84%B1%E8%BD%A8%E5%90%8E%E6%81%A2%E5%A4%8D%E4%BD%9C%E4%B8%9A%E7%94%BB%E9%9D%A2&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E5%88%97%E8%BD%A6%E8%84%B1%E8%BD%A8%E5%90%8E%E6%81%A2%E5%A4%8D%E4%BD%9C%E4%B8%9A%E7%94%BB%E9%9D%A2",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E5%88%97%E8%BD%A6%E8%84%B1%E8%BD%A8%E5%90%8E%E6%81%A2%E5%A4%8D%E4%BD%9C%E4%B8%9A%E7%94%BB%E9%9D%A2"
-    },
-    {
-      "id": "快手-t14",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "蒙古国11省遭遇白灾",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE"
-    },
-    {
-      "id": "快手-t15",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "众人红袋装水不漏水挑战",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BC%97%E4%BA%BA%E7%BA%A2%E8%A2%8B%E8%A3%85%E6%B0%B4%E4%B8%8D%E6%BC%8F%E6%B0%B4%E6%8C%91%E6%88%98&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E4%BC%97%E4%BA%BA%E7%BA%A2%E8%A2%8B%E8%A3%85%E6%B0%B4%E4%B8%8D%E6%BC%8F%E6%B0%B4%E6%8C%91%E6%88%98",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%BC%97%E4%BA%BA%E7%BA%A2%E8%A2%8B%E8%A3%85%E6%B0%B4%E4%B8%8D%E6%BC%8F%E6%B0%B4%E6%8C%91%E6%88%98"
-    },
-    {
-      "id": "快手-t16",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "广州局地气温零下2度",
-      "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
-      "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%B9%BF%E5%B7%9E%E5%B1%80%E5%9C%B0%E6%B0%94%E6%B8%A9%E9%9B%B6%E4%B8%8B2%E5%BA%A6&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E5%B9%BF%E5%B7%9E%E5%B1%80%E5%9C%B0%E6%B0%94%E6%B8%A9%E9%9B%B6%E4%B8%8B2%E5%BA%A6",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%B9%BF%E5%B7%9E%E5%B1%80%E5%9C%B0%E6%B0%94%E6%B8%A9%E9%9B%B6%E4%B8%8B2%E5%BA%A6"
-    },
-    {
-      "id": "快手-t17",
-      "platform": "快手",
-      "cat": "情绪共鸣",
-      "title": "俄称与中国一致反对军国主义",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BF%84%E7%A7%B0%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E4%BF%84%E7%A7%B0%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%BF%84%E7%A7%B0%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89"
-    },
-    {
       "id": "快手-t18",
       "platform": "快手",
       "cat": "情绪共鸣",
-      "title": "月嫂通乳不消毒产妇进ICU",
+      "title": "日本将遇十年一遇强降雪",
       "analysis": "情绪共鸣是转发发动机，普通人的真实瞬间比精致人设更戳人，完播和转发双高。",
       "idea": "原创思路：用 vlog 纪实而非说教，让观众在你身上看到自己。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%9C%88%E5%AB%82%E9%80%9A%E4%B9%B3%E4%B8%8D%E6%B6%88%E6%AF%92%E4%BA%A7%E5%A6%87%E8%BF%9BICU&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%9C%88%E5%AB%82%E9%80%9A%E4%B9%B3%E4%B8%8D%E6%B6%88%E6%AF%92%E4%BA%A7%E5%A6%87%E8%BF%9BICU",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%9C%88%E5%AB%82%E9%80%9A%E4%B9%B3%E4%B8%8D%E6%B6%88%E6%AF%92%E4%BA%A7%E5%A6%87%E8%BF%9BICU"
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%97%A5%E6%9C%AC%E5%B0%86%E9%81%87%E5%8D%81%E5%B9%B4%E4%B8%80%E9%81%87%E5%BC%BA%E9%99%8D%E9%9B%AA&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E5%B0%86%E9%81%87%E5%8D%81%E5%B9%B4%E4%B8%80%E9%81%87%E5%BC%BA%E9%99%8D%E9%9B%AA",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E5%B0%86%E9%81%87%E5%8D%81%E5%B9%B4%E4%B8%80%E9%81%87%E5%BC%BA%E9%99%8D%E9%9B%AA"
     },
     {
       "id": "快手-t19",
       "platform": "快手",
       "cat": "情绪共鸣",
-      "title": "新加坡110万居民资料或泄露",
+      "title": "我的年度色彩关键词",
       "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
       "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%96%B0%E5%8A%A0%E5%9D%A1110%E4%B8%87%E5%B1%85%E6%B0%91%E8%B5%84%E6%96%99%E6%88%96%E6%B3%84%E9%9C%B2&rankType=1",
-      "dy_link": "https://www.douyin.com/search/%E6%96%B0%E5%8A%A0%E5%9D%A1110%E4%B8%87%E5%B1%85%E6%B0%91%E8%B5%84%E6%96%99%E6%88%96%E6%B3%84%E9%9C%B2",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%96%B0%E5%8A%A0%E5%9D%A1110%E4%B8%87%E5%B1%85%E6%B0%91%E8%B5%84%E6%96%99%E6%88%96%E6%B3%84%E9%9C%B2"
+      "real_url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E8%89%B2%E5%BD%A9%E5%85%B3%E9%94%AE%E8%AF%8D&rankType=1",
+      "dy_link": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E8%89%B2%E5%BD%A9%E5%85%B3%E9%94%AE%E8%AF%8D",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E8%89%B2%E5%BD%A9%E5%85%B3%E9%94%AE%E8%AF%8D"
     },
     {
       "id": "微博-t0",
@@ -676,225 +676,269 @@
     {
       "id": "微博-t1",
       "platform": "微博",
-      "cat": "护肤身体护理",
-      "title": "王昭君首个无双皮肤梦江南",
-      "analysis": "换季泛红、干皮急救等关键词搜索量大，长尾流量稳定。",
-      "idea": "原创思路：做「混干微敏皮实测」系列，按早C晚A/保湿/防晒分集，用红叉绿勾视觉提升点击。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97%23",
-      "dy_link": "https://www.douyin.com/search/%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97"
+      "cat": "鞋履配饰",
+      "title": "保洁大叔直播包饺子赞助超一年工资",
+      "analysis": "上脚/上身对比比文字描述更有说服力，评论区高频问链接。",
+      "idea": "原创思路：做「宽肩/小个子专属鞋包」系列，每期一个痛点，封面用上脚对比。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84%23",
+      "dy_link": "https://www.douyin.com/search/%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84"
     },
     {
       "id": "微博-t2",
       "platform": "微博",
-      "cat": "护肤身体护理",
-      "title": "王者荣耀 梦江南无双皮肤",
-      "analysis": "敏感肌痛点精准、决策成本高，真实测评+平价方案收藏率高，适合建立信任基本盘。",
-      "idea": "原创思路：用「空瓶记/红黑榜」形式讲清楚哪些真有用，帮观众省决策成本。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%23",
-      "dy_link": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4"
+      "cat": "影视",
+      "title": "剧版哈利波特 好看",
+      "analysis": "影视解说长尾流量大，争议话题易引发讨论。",
+      "idea": "原创思路：用情绪共鸣角度解读经典，而非剧透。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E5%A5%BD%E7%9C%8B%23",
+      "dy_link": "https://www.douyin.com/search/%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E5%A5%BD%E7%9C%8B",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E5%A5%BD%E7%9C%8B"
     },
     {
       "id": "微博-t3",
       "platform": "微博",
-      "cat": "情绪共鸣",
-      "title": "华为供应商被虐到崩溃",
-      "analysis": "治愈系内容在晚间流量高峰表现尤其好，评论区易形成陪伴感。",
-      "idea": "原创思路：做「行政前台的情绪日记」系列，真实记录打工日常，结尾一句治愈金句。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83%23",
-      "dy_link": "https://www.douyin.com/search/%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83"
+      "cat": "护肤身体护理",
+      "title": "年轻人为何愿为一次性脆皮捏捏买单",
+      "analysis": "换季泛红、干皮急救等关键词搜索量大，长尾流量稳定。",
+      "idea": "原创思路：做「混干微敏皮实测」系列，按早C晚A/保湿/防晒分集，用红叉绿勾视觉提升点击。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%84%BF%E4%B8%BA%E4%B8%80%E6%AC%A1%E6%80%A7%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E4%B9%B0%E5%8D%95%23",
+      "dy_link": "https://www.douyin.com/search/%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%84%BF%E4%B8%BA%E4%B8%80%E6%AC%A1%E6%80%A7%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E4%B9%B0%E5%8D%95",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E6%84%BF%E4%B8%BA%E4%B8%80%E6%AC%A1%E6%80%A7%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E4%B9%B0%E5%8D%95"
     },
     {
       "id": "微博-t4",
       "platform": "微博",
-      "cat": "好物",
-      "title": "山姆取暖神器卖爆了",
-      "analysis": "好物分享是 evergreen 流量，低客单价+高实用易被收藏转发，抄作业心理强。",
-      "idea": "原创思路：按场景而非品类组织（通勤/睡前/办公），让观众直接对号入座。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86%23",
-      "dy_link": "https://www.douyin.com/search/%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%B1%B1%E5%A7%86%E5%8F%96%E6%9A%96%E7%A5%9E%E5%99%A8%E5%8D%96%E7%88%86%E4%BA%86"
+      "cat": "旅行",
+      "title": "王子璇自费三万参加后会友期旅行团",
+      "analysis": "旅行内容治愈感和实用性强，攻略类收藏率高，长尾流量好。",
+      "idea": "原创思路：用拍照机位作为钩子，把旅行和你的拍照擅长结合。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E8%B4%B9%E4%B8%89%E4%B8%87%E5%8F%82%E5%8A%A0%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%97%85%E8%A1%8C%E5%9B%A2%23",
+      "dy_link": "https://www.douyin.com/search/%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E8%B4%B9%E4%B8%89%E4%B8%87%E5%8F%82%E5%8A%A0%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%97%85%E8%A1%8C%E5%9B%A2",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E8%B4%B9%E4%B8%89%E4%B8%87%E5%8F%82%E5%8A%A0%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%97%85%E8%A1%8C%E5%9B%A2"
     },
     {
       "id": "微博-t5",
       "platform": "微博",
-      "cat": "美食",
-      "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-      "analysis": "一人食/快手菜切中独居打工人痛点，实用性强。",
-      "idea": "原创思路：做「打工人带饭」系列，快手+便宜，封面用成品图+时长。",
-      "real_url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86%23",
-      "dy_link": "https://www.douyin.com/search/22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86",
-      "bz_link": "https://search.bilibili.com/all?keyword=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86"
+      "cat": "职场",
+      "title": "上班后理解微信名用真名了",
+      "analysis": "真实不鸡汤的职场经验在打工人中极受欢迎。",
+      "idea": "原创思路：做「普通打工人职场生存」系列，真实不鸡汤。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E7%8F%AD%E5%90%8E%E7%90%86%E8%A7%A3%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%94%A8%E7%9C%9F%E5%90%8D%E4%BA%86%23",
+      "dy_link": "https://www.douyin.com/search/%E4%B8%8A%E7%8F%AD%E5%90%8E%E7%90%86%E8%A7%A3%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%94%A8%E7%9C%9F%E5%90%8D%E4%BA%86",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%8A%E7%8F%AD%E5%90%8E%E7%90%86%E8%A7%A3%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%94%A8%E7%9C%9F%E5%90%8D%E4%BA%86"
     },
     {
       "id": "微博-t6",
       "platform": "微博",
-      "cat": "美食",
-      "title": "酒局吃一半叫你去千万别去",
-      "analysis": "美食是全民赛道，完播和收藏极高，教程类易被反复观看。",
-      "idea": "原创思路：用「翻车vs成功」对比制造看点，真实感拉满。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB%23",
-      "dy_link": "https://www.douyin.com/search/%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E9%85%92%E5%B1%80%E5%90%83%E4%B8%80%E5%8D%8A%E5%8F%AB%E4%BD%A0%E5%8E%BB%E5%8D%83%E4%B8%87%E5%88%AB%E5%8E%BB"
+      "cat": "唱歌碎片",
+      "title": "汪苏泷演唱会在暗示什么",
+      "analysis": "才艺展示算法友好，情绪歌评论区活跃，对口型/变装可低成本蹭热点BGM。",
+      "idea": "原创思路：把唱歌当情绪出口而不是才艺表演，更真实。",
+      "real_url": "https://s.weibo.com/weibo?q=%23%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%BC%94%E5%94%B1%E4%BC%9A%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88%23",
+      "dy_link": "https://www.douyin.com/search/%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%BC%94%E5%94%B1%E4%BC%9A%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%BC%94%E5%94%B1%E4%BC%9A%E5%9C%A8%E6%9A%97%E7%A4%BA%E4%BB%80%E4%B9%88"
     },
     {
       "id": "微博-t7",
       "platform": "微博",
-      "cat": "护肤身体护理",
-      "title": "店家用出生4天婴儿宣传双眼皮贴",
-      "analysis": "换季泛红、干皮急救等关键词搜索量大，长尾流量稳定。",
-      "idea": "原创思路：做「混干微敏皮实测」系列，按早C晚A/保湿/防晒分集，用红叉绿勾视觉提升点击。",
-      "real_url": "https://s.weibo.com/weibo?q=%23%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4%23",
-      "dy_link": "https://www.douyin.com/search/%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E5%BA%97%E5%AE%B6%E7%94%A8%E5%87%BA%E7%94%9F4%E5%A4%A9%E5%A9%B4%E5%84%BF%E5%AE%A3%E4%BC%A0%E5%8F%8C%E7%9C%BC%E7%9A%AE%E8%B4%B4"
-    },
-    {
-      "id": "微博-t8",
-      "platform": "微博",
       "cat": "唱歌碎片",
       "title": "下班对镜翻唱",
-      "analysis": "才艺展示算法友好，情绪歌评论区活跃，对口型/变装可低成本蹭热点BGM。",
-      "idea": "原创思路：把唱歌当情绪出口而不是才艺表演，更真实。",
+      "analysis": "唱歌碎片穿插在vlog里，能低成本吸才艺粉又不抢主线。",
+      "idea": "原创思路：做「下班对镜唱」系列，素颜工服→精致变装反差，蹭热点BGM。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E4%B8%8B%E7%8F%AD%E5%AF%B9%E9%95%9C%E7%BF%BB%E5%94%B1",
       "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E7%8F%AD%E5%AF%B9%E9%95%9C%E7%BF%BB%E5%94%B1"
     },
     {
-      "id": "微博-t9",
+      "id": "微博-t8",
       "platform": "微博",
       "cat": "美食",
       "title": "便利店神仙吃法",
-      "analysis": "一人食/快手菜切中独居打工人痛点，实用性强。",
-      "idea": "原创思路：做「打工人带饭」系列，快手+便宜，封面用成品图+时长。",
+      "analysis": "美食是全民赛道，完播和收藏极高，教程类易被反复观看。",
+      "idea": "原创思路：用「翻车vs成功」对比制造看点，真实感拉满。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E4%BE%BF%E5%88%A9%E5%BA%97%E7%A5%9E%E4%BB%99%E5%90%83%E6%B3%95",
       "bz_link": "https://search.bilibili.com/all?keyword=%E4%BE%BF%E5%88%A9%E5%BA%97%E7%A5%9E%E4%BB%99%E5%90%83%E6%B3%95"
     },
     {
-      "id": "微博-t10",
+      "id": "微博-t9",
       "platform": "微博",
       "cat": "旅行",
       "title": "小众打卡地",
-      "analysis": "旅行内容治愈感和实用性强，攻略类收藏率高，长尾流量好。",
-      "idea": "原创思路：用拍照机位作为钩子，把旅行和你的拍照擅长结合。",
+      "analysis": "周边游/低成本路线在节假日前后搜索量暴涨。",
+      "idea": "原创思路：做「打工人周末逃离」系列，近郊+低成本，附详细路线。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E5%B0%8F%E4%BC%97%E6%89%93%E5%8D%A1%E5%9C%B0",
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E4%BC%97%E6%89%93%E5%8D%A1%E5%9C%B0"
     },
     {
-      "id": "微博-t11",
+      "id": "微博-t10",
       "platform": "微博",
       "cat": "搞笑",
       "title": "当代上班图鉴",
-      "analysis": "职场/社恐题材和打工人身份天然契合，共鸣强。",
-      "idea": "原创思路：做「前台视角的职场发疯」系列，夸张但真实。",
+      "analysis": "搞笑内容转发率最高，情绪释放需求大，易破圈。",
+      "idea": "原创思路：用分饰两角的短剧形式，降低表演门槛。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E5%BD%93%E4%BB%A3%E4%B8%8A%E7%8F%AD%E5%9B%BE%E9%89%B4",
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%BD%93%E4%BB%A3%E4%B8%8A%E7%8F%AD%E5%9B%BE%E9%89%B4"
     },
     {
-      "id": "微博-t12",
+      "id": "微博-t11",
       "platform": "微博",
       "cat": "影视",
       "title": "悬疑剧解析",
-      "analysis": "影视解说长尾流量大，争议话题易引发讨论。",
-      "idea": "原创思路：用情绪共鸣角度解读经典，而非剧透。",
+      "analysis": "盘点/避雷类比长解说更易完播和收藏。",
+      "idea": "原创思路：做「普通人观影」短评，真诚不装，3分钟讲清值不值得看。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%82%AC%E7%96%91%E5%89%A7%E8%A7%A3%E6%9E%90",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%82%AC%E7%96%91%E5%89%A7%E8%A7%A3%E6%9E%90"
     },
     {
-      "id": "微博-t13",
+      "id": "微博-t12",
       "platform": "微博",
       "cat": "知识",
       "title": "法律常识",
-      "analysis": "短知识点比长科普更易完播，适合碎片时间。",
-      "idea": "原创思路：做「打工人必备常识」系列，实用短知识点。",
+      "analysis": "知识类内容收藏率高，自带学到东西价值，易被转发。",
+      "idea": "原创思路：用案例讲知识，比纯理论更易懂。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%B3%95%E5%BE%8B%E5%B8%B8%E8%AF%86",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%B3%95%E5%BE%8B%E5%B8%B8%E8%AF%86"
     },
     {
-      "id": "微博-t14",
+      "id": "微博-t13",
       "platform": "微博",
       "cat": "健身",
       "title": "办公室拉伸",
-      "analysis": "健身教程可跟练，收藏率高，完播较好。",
-      "idea": "原创思路：用「不饿肚子/碎片时间」降低健身心理门槛。",
+      "analysis": "办公室/睡前场景降低跟练门槛，打工人受众精准。",
+      "idea": "原创思路：做「工位微运动」系列，零器械可练。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E5%8A%9E%E5%85%AC%E5%AE%A4%E6%8B%89%E4%BC%B8",
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%8A%9E%E5%85%AC%E5%AE%A4%E6%8B%89%E4%BC%B8"
     },
     {
-      "id": "微博-t15",
+      "id": "微博-t14",
       "platform": "微博",
       "cat": "数码",
       "title": "电脑清理",
-      "analysis": "女生向数码避坑内容供给少，蓝海明显。",
-      "idea": "原创思路：做「女生数码避坑」系列，说人话不讲参数。",
+      "analysis": "数码测评决策成本高，真实体验比参数更有用。",
+      "idea": "原创思路：把数码和你的拍照擅长结合，讲手机出片技巧。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E7%94%B5%E8%84%91%E6%B8%85%E7%90%86",
       "bz_link": "https://search.bilibili.com/all?keyword=%E7%94%B5%E8%84%91%E6%B8%85%E7%90%86"
     },
     {
-      "id": "微博-t16",
+      "id": "微博-t15",
       "platform": "微博",
       "cat": "职场",
       "title": "汇报技巧",
-      "analysis": "职场内容共鸣强、易转发，实用技巧收藏率高。",
-      "idea": "原创思路：用前台视角讲职场，稀缺又有代入感。",
+      "analysis": "真实不鸡汤的职场经验在打工人中极受欢迎。",
+      "idea": "原创思路：做「普通打工人职场生存」系列，真实不鸡汤。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%B1%87%E6%8A%A5%E6%8A%80%E5%B7%A7",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%B1%87%E6%8A%A5%E6%8A%80%E5%B7%A7"
     },
     {
-      "id": "微博-t17",
+      "id": "微博-t16",
       "platform": "微博",
       "cat": "穿搭",
       "title": "极简风基础款清单",
-      "analysis": "全身镜+原相机展示真实效果比精修图更可信，易获「求链接」，通勤场景可自然植入平价单品。",
-      "idea": "原创思路：做「宽肩/小个子专属」系列，每期一个痛点（领型/裤型/配色），封面用前后对比+大字痛点，结尾抛「想要链接打1」引互动。",
+      "analysis": "显瘦/避雷是穿搭永久流量池，肩宽、小个子标签差异化强，评论区互动和转化意愿都高。",
+      "idea": "原创思路：用「普通人也能抄」的角度，把热门穿搭改成你的身形版本，强调真实可穿而非硬凹造型。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%9E%81%E7%AE%80%E9%A3%8E%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%B8%85%E5%8D%95",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%9E%81%E7%AE%80%E9%A3%8E%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%B8%85%E5%8D%95"
     },
     {
-      "id": "微博-t18",
+      "id": "微博-t17",
       "platform": "微博",
       "cat": "妆容",
       "title": "通勤伪素颜妆",
-      "analysis": "短平快+前后对比天然拉高完播，通勤/新手关键词降低门槛，评论区爱问色号链接。",
-      "idea": "原创思路：从「新手/敏感肌」视角切入，把复杂教程拆成傻瓜步骤，降低学习门槛。",
+      "analysis": "早八场景精准戳中打工人「想美但懒」的痛点，5分钟内完成降低收藏门槛。",
+      "idea": "原创思路：做「素颜→精致」系列，封面用前后对比，强调「普通人也能学会」，结尾留色号清单。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E9%80%9A%E5%8B%A4%E4%BC%AA%E7%B4%A0%E9%A2%9C%E5%A6%86",
       "bz_link": "https://search.bilibili.com/all?keyword=%E9%80%9A%E5%8B%A4%E4%BC%AA%E7%B4%A0%E9%A2%9C%E5%A6%86"
     },
     {
-      "id": "微博-t19",
+      "id": "微博-t18",
       "platform": "微博",
       "cat": "护肤身体护理",
       "title": "敏感肌防晒怎么选",
-      "analysis": "换季泛红、干皮急救等关键词搜索量大，长尾流量稳定。",
-      "idea": "原创思路：做「混干微敏皮实测」系列，按早C晚A/保湿/防晒分集，用红叉绿勾视觉提升点击。",
+      "analysis": "敏感肌痛点精准、决策成本高，真实测评+平价方案收藏率高，适合建立信任基本盘。",
+      "idea": "原创思路：用「空瓶记/红黑榜」形式讲清楚哪些真有用，帮观众省决策成本。",
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%95%8F%E6%84%9F%E8%82%8C%E9%98%B2%E6%99%92%E6%80%8E%E4%B9%88%E9%80%89",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%95%8F%E6%84%9F%E8%82%8C%E9%98%B2%E6%99%92%E6%80%8E%E4%B9%88%E9%80%89"
     },
     {
+      "id": "微博-t19",
+      "platform": "微博",
+      "cat": "测评",
+      "title": "平价vs大牌粉底测评",
+      "analysis": "高决策成本品类（美妆/小家电）的实测内容收藏率明显高于纯种草。",
+      "idea": "原创思路：做「普通人视角测评」，不堆参数，只说值不值得买+适合谁，结尾给明确结论。",
+      "real_url": "",
+      "dy_link": "https://www.douyin.com/search/%E5%B9%B3%E4%BB%B7vs%E5%A4%A7%E7%89%8C%E7%B2%89%E5%BA%95%E6%B5%8B%E8%AF%84",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%B9%B3%E4%BB%B7vs%E5%A4%A7%E7%89%8C%E7%B2%89%E5%BA%95%E6%B5%8B%E8%AF%84"
+    },
+    {
       "id": "B站-t0",
       "platform": "B站",
       "cat": "影视",
-      "title": "【纪录片】人生一串 第四季 08 扬名立万",
+      "title": "和Links徒步三天，拍出了影视飓风最长的一期",
       "analysis": "影视解说长尾流量大，争议话题易引发讨论。",
       "idea": "原创思路：用情绪共鸣角度解读经典，而非剧透。",
-      "real_url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-      "dy_link": "https://www.douyin.com/search/%E3%80%90%E7%BA%AA%E5%BD%95%E7%89%87%E3%80%91%E4%BA%BA%E7%94%9F%E4%B8%80%E4%B8%B2%20%E7%AC%AC%E5%9B%9B%E5%AD%A3%2008%20%E6%89%AC%E5%90%8D%E7%AB%8B%E4%B8%87",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%BA%AA%E5%BD%95%E7%89%87%E3%80%91%E4%BA%BA%E7%94%9F%E4%B8%80%E4%B8%B2%20%E7%AC%AC%E5%9B%9B%E5%AD%A3%2008%20%E6%89%AC%E5%90%8D%E7%AB%8B%E4%B8%87"
+      "real_url": "https://www.bilibili.com/video/BV1knSMzvEic",
+      "dy_link": "https://www.douyin.com/search/%E5%92%8CLinks%E5%BE%92%E6%AD%A5%E4%B8%89%E5%A4%A9%EF%BC%8C%E6%8B%8D%E5%87%BA%E4%BA%86%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E6%9C%80%E9%95%BF%E7%9A%84%E4%B8%80%E6%9C%9F",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E5%92%8CLinks%E5%BE%92%E6%AD%A5%E4%B8%89%E5%A4%A9%EF%BC%8C%E6%8B%8D%E5%87%BA%E4%BA%86%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E6%9C%80%E9%95%BF%E7%9A%84%E4%B8%80%E6%9C%9F"
     },
     {
       "id": "B站-t1",
+      "platform": "B站",
+      "cat": "vlog日常",
+      "title": "【TF家族练习生】《TLOG》18：12月日常训练实录",
+      "analysis": "真实记录比精致摆拍更易引发「我也能拍」的跟拍欲。",
+      "idea": "原创思路：做「前台的一天」系列，真实记录+碎片才艺，建立立体人设。",
+      "real_url": "https://www.bilibili.com/video/BV1hHSuzXEL9",
+      "dy_link": "https://www.douyin.com/search/%E3%80%90TF%E5%AE%B6%E6%97%8F%E7%BB%83%E4%B9%A0%E7%94%9F%E3%80%91%E3%80%8ATLOG%E3%80%8B18%EF%BC%9A12%E6%9C%88%E6%97%A5%E5%B8%B8%E8%AE%AD%E7%BB%83%E5%AE%9E%E5%BD%95",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E3%80%90TF%E5%AE%B6%E6%97%8F%E7%BB%83%E4%B9%A0%E7%94%9F%E3%80%91%E3%80%8ATLOG%E3%80%8B18%EF%BC%9A12%E6%9C%88%E6%97%A5%E5%B8%B8%E8%AE%AD%E7%BB%83%E5%AE%9E%E5%BD%95"
+    },
+    {
+      "id": "B站-t2",
+      "platform": "B站",
+      "cat": "护肤身体护理",
+      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
+      "analysis": "敏感肌痛点精准、决策成本高，真实测评+平价方案收藏率高，适合建立信任基本盘。",
+      "idea": "原创思路：用「空瓶记/红黑榜」形式讲清楚哪些真有用，帮观众省决策成本。",
+      "real_url": "https://www.bilibili.com/video/BV11tStzhEpv",
+      "dy_link": "https://www.douyin.com/search/%E3%80%90%E7%8E%8B%E6%98%AD%E5%90%9B-%E6%A2%A6%E6%B1%9F%E5%8D%97%E3%80%91%E7%9A%AE%E8%82%A4PV%E4%B8%8A%E7%BA%BF%EF%BC%8C%E9%82%80%E8%AF%B7%E6%9E%97%E4%BF%8A%E6%9D%B0%E4%B8%BA%E7%9A%AE%E8%82%A4%E5%88%9B%E4%BD%9C%E7%89%B9%E5%88%AB%E7%89%88%E3%80%8A%E6%B1%9F%E5%8D%97%E3%80%8B%EF%BC%81",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%8E%8B%E6%98%AD%E5%90%9B-%E6%A2%A6%E6%B1%9F%E5%8D%97%E3%80%91%E7%9A%AE%E8%82%A4PV%E4%B8%8A%E7%BA%BF%EF%BC%8C%E9%82%80%E8%AF%B7%E6%9E%97%E4%BF%8A%E6%9D%B0%E4%B8%BA%E7%9A%AE%E8%82%A4%E5%88%9B%E4%BD%9C%E7%89%B9%E5%88%AB%E7%89%88%E3%80%8A%E6%B1%9F%E5%8D%97%E3%80%8B%EF%BC%81"
+    },
+    {
+      "id": "B站-t3",
+      "platform": "B站",
+      "cat": "美食",
+      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
+      "analysis": "一人食/快手菜切中独居打工人痛点，实用性强。",
+      "idea": "原创思路：做「打工人带饭」系列，快手+便宜，封面用成品图+时长。",
+      "real_url": "https://www.bilibili.com/video/BV11PUXzcESH",
+      "dy_link": "https://www.douyin.com/search/%E9%A2%84%E7%A5%9D%E5%90%84%E4%BD%8D%E5%B9%B2%E5%91%98%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%EF%BC%8C%E6%84%9F%E6%81%A9%E6%9C%89%E5%A4%A7%E5%AE%B6%E7%9A%842026%EF%BC%8C%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%EF%BC%8C%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83%EF%BC%81",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E9%A2%84%E7%A5%9D%E5%90%84%E4%BD%8D%E5%B9%B2%E5%91%98%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%EF%BC%8C%E6%84%9F%E6%81%A9%E6%9C%89%E5%A4%A7%E5%AE%B6%E7%9A%842026%EF%BC%8C%E6%96%B0%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C%E5%B8%8C%E6%9C%9B%E5%A4%A7%E5%AE%B6%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%EF%BC%8C%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83%EF%BC%81"
+    },
+    {
+      "id": "B站-t4",
+      "platform": "B站",
+      "cat": "影视",
+      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
+      "analysis": "影视解说长尾流量大，争议话题易引发讨论。",
+      "idea": "原创思路：用情绪共鸣角度解读经典，而非剧透。",
+      "real_url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
+      "dy_link": "https://www.douyin.com/search/%E3%80%8A%E8%93%9D%E8%89%B2%E6%98%9F%E5%8E%9F%EF%BC%9A%E6%97%85%E8%B0%A3%E3%80%8B%E5%89%A7%E6%83%85%E5%8A%A8%E7%94%BB%20%7C%20%E4%BA%88%E4%BD%A0%E6%98%9F%E5%85%89",
+      "bz_link": "https://search.bilibili.com/all?keyword=%E3%80%8A%E8%93%9D%E8%89%B2%E6%98%9F%E5%8E%9F%EF%BC%9A%E6%97%85%E8%B0%A3%E3%80%8B%E5%89%A7%E6%83%85%E5%8A%A8%E7%94%BB%20%7C%20%E4%BA%88%E4%BD%A0%E6%98%9F%E5%85%89"
+    },
+    {
+      "id": "B站-t5",
       "platform": "B站",
       "cat": "影视",
       "title": "经典台词盘点",
@@ -905,7 +949,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E7%BB%8F%E5%85%B8%E5%8F%B0%E8%AF%8D%E7%9B%98%E7%82%B9"
     },
     {
-      "id": "B站-t2",
+      "id": "B站-t6",
       "platform": "B站",
       "cat": "知识",
       "title": "职场潜规则",
@@ -916,7 +960,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E8%81%8C%E5%9C%BA%E6%BD%9C%E8%A7%84%E5%88%99"
     },
     {
-      "id": "B站-t3",
+      "id": "B站-t7",
       "platform": "B站",
       "cat": "健身",
       "title": "居家hiit",
@@ -927,7 +971,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%B1%85%E5%AE%B6hiit"
     },
     {
-      "id": "B站-t4",
+      "id": "B站-t8",
       "platform": "B站",
       "cat": "数码",
       "title": "手机拍照技巧",
@@ -938,7 +982,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%89%8B%E6%9C%BA%E6%8B%8D%E7%85%A7%E6%8A%80%E5%B7%A7"
     },
     {
-      "id": "B站-t5",
+      "id": "B站-t9",
       "platform": "B站",
       "cat": "职场",
       "title": "汇报技巧",
@@ -949,7 +993,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%B1%87%E6%8A%A5%E6%8A%80%E5%B7%A7"
     },
     {
-      "id": "B站-t6",
+      "id": "B站-t10",
       "platform": "B站",
       "cat": "穿搭",
       "title": "梨形身材显瘦穿搭公式",
@@ -960,7 +1004,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%A2%A8%E5%BD%A2%E8%BA%AB%E6%9D%90%E6%98%BE%E7%98%A6%E7%A9%BF%E6%90%AD%E5%85%AC%E5%BC%8F"
     },
     {
-      "id": "B站-t7",
+      "id": "B站-t11",
       "platform": "B站",
       "cat": "妆容",
       "title": "单眼皮放大双眼妆",
@@ -971,7 +1015,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%8D%95%E7%9C%BC%E7%9A%AE%E6%94%BE%E5%A4%A7%E5%8F%8C%E7%9C%BC%E5%A6%86"
     },
     {
-      "id": "B站-t8",
+      "id": "B站-t12",
       "platform": "B站",
       "cat": "护肤身体护理",
       "title": "身体乳测评红黑榜",
@@ -982,7 +1026,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E8%BA%AB%E4%BD%93%E4%B9%B3%E6%B5%8B%E8%AF%84%E7%BA%A2%E9%BB%91%E6%A6%9C"
     },
     {
-      "id": "B站-t9",
+      "id": "B站-t13",
       "platform": "B站",
       "cat": "测评",
       "title": "小家电红黑榜",
@@ -993,7 +1037,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%AE%B6%E7%94%B5%E7%BA%A2%E9%BB%91%E6%A6%9C"
     },
     {
-      "id": "B站-t10",
+      "id": "B站-t14",
       "platform": "B站",
       "cat": "好物",
       "title": "通勤包里装什么",
@@ -1004,7 +1048,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E9%80%9A%E5%8B%A4%E5%8C%85%E9%87%8C%E8%A3%85%E4%BB%80%E4%B9%88"
     },
     {
-      "id": "B站-t11",
+      "id": "B站-t15",
       "platform": "B站",
       "cat": "鞋履配饰",
       "title": "平价项链红黑榜",
@@ -1015,7 +1059,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%B9%B3%E4%BB%B7%E9%A1%B9%E9%93%BE%E7%BA%A2%E9%BB%91%E6%A6%9C"
     },
     {
-      "id": "B站-t12",
+      "id": "B站-t16",
       "platform": "B站",
       "cat": "网购避坑",
       "title": "凑单陷阱",
@@ -1026,7 +1070,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E5%87%91%E5%8D%95%E9%99%B7%E9%98%B1"
     },
     {
-      "id": "B站-t13",
+      "id": "B站-t17",
       "platform": "B站",
       "cat": "情绪共鸣",
       "title": "普通女生的20岁",
@@ -1037,7 +1081,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%99%AE%E9%80%9A%E5%A5%B3%E7%94%9F%E7%9A%8420%E5%B2%81"
     },
     {
-      "id": "B站-t14",
+      "id": "B站-t18",
       "platform": "B站",
       "cat": "女性成长",
       "title": "普通女孩搞钱思路",
@@ -1048,7 +1092,7 @@
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%99%AE%E9%80%9A%E5%A5%B3%E5%AD%A9%E6%90%9E%E9%92%B1%E6%80%9D%E8%B7%AF"
     },
     {
-      "id": "B站-t15",
+      "id": "B站-t19",
       "platform": "B站",
       "cat": "审美建立",
       "title": "普通人穿搭审美",
@@ -1057,50 +1101,6 @@
       "real_url": "",
       "dy_link": "https://www.douyin.com/search/%E6%99%AE%E9%80%9A%E4%BA%BA%E7%A9%BF%E6%90%AD%E5%AE%A1%E7%BE%8E",
       "bz_link": "https://search.bilibili.com/all?keyword=%E6%99%AE%E9%80%9A%E4%BA%BA%E7%A9%BF%E6%90%AD%E5%AE%A1%E7%BE%8E"
-    },
-    {
-      "id": "B站-t16",
-      "platform": "B站",
-      "cat": "消费观",
-      "title": "100元过一周",
-      "analysis": "消费观内容易引发讨论和站队，评论区活跃，适合带出好物转化。",
-      "idea": "原创思路：用「精致穷」的真实账本，替代说教式理财。",
-      "real_url": "",
-      "dy_link": "https://www.douyin.com/search/100%E5%85%83%E8%BF%87%E4%B8%80%E5%91%A8",
-      "bz_link": "https://search.bilibili.com/all?keyword=100%E5%85%83%E8%BF%87%E4%B8%80%E5%91%A8"
-    },
-    {
-      "id": "B站-t17",
-      "platform": "B站",
-      "cat": "vlog日常",
-      "title": "打工人的24h",
-      "analysis": "真实记录比精致摆拍更易引发「我也能拍」的跟拍欲。",
-      "idea": "原创思路：做「前台的一天」系列，真实记录+碎片才艺，建立立体人设。",
-      "real_url": "",
-      "dy_link": "https://www.douyin.com/search/%E6%89%93%E5%B7%A5%E4%BA%BA%E7%9A%8424h",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E6%89%93%E5%B7%A5%E4%BA%BA%E7%9A%8424h"
-    },
-    {
-      "id": "B站-t18",
-      "platform": "B站",
-      "cat": "唱歌碎片",
-      "title": "素颜清唱",
-      "analysis": "才艺展示算法友好，情绪歌评论区活跃，对口型/变装可低成本蹭热点BGM。",
-      "idea": "原创思路：把唱歌当情绪出口而不是才艺表演，更真实。",
-      "real_url": "",
-      "dy_link": "https://www.douyin.com/search/%E7%B4%A0%E9%A2%9C%E6%B8%85%E5%94%B1",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E7%B4%A0%E9%A2%9C%E6%B8%85%E5%94%B1"
-    },
-    {
-      "id": "B站-t19",
-      "platform": "B站",
-      "cat": "美食",
-      "title": "一人食晚餐",
-      "analysis": "一人食/快手菜切中独居打工人痛点，实用性强。",
-      "idea": "原创思路：做「打工人带饭」系列，快手+便宜，封面用成品图+时长。",
-      "real_url": "",
-      "dy_link": "https://www.douyin.com/search/%E4%B8%80%E4%BA%BA%E9%A3%9F%E6%99%9A%E9%A4%90",
-      "bz_link": "https://search.bilibili.com/all?keyword=%E4%B8%80%E4%BA%BA%E9%A3%9F%E6%99%9A%E9%A4%90"
     }
   ],
   "reposts": [
@@ -2407,546 +2407,618 @@
   ],
   "news": [
     {
-      "title": "谁把MV弄到了没人看的地步？",
-      "time": "Fri, 25 Dec 2026 11:54:21",
-      "summary": "本文来自微信公众号： 印客美学 ，作者：小印还记得当年打开欧美歌曲MV，角落里会出现的那个VEVO标志吗？在2000-2010年代，Vevo几乎是欧美流行音乐视频不可绕开的存在。但就在前几天，这个运营了17年的音乐视频平台宣布停止运营。而国",
-      "url": "https://www.huxiu.com/article/4916882.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
-      "time": "Fri, 25 Dec 2026 11:53:51",
-      "summary": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌；通信设备、半导体下跌；稀土概念爆发，保险、券商、银行上涨",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
+      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
+      "time": "Fri, 25 Dec 2026 23:18:56",
+      "summary": "元旦临近，各地节庆消费、鲜花市场和海鲜供应持续升温。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
       "source": "中国新闻网",
       "cat": "财经动态"
     },
     {
-      "title": "京东纾困追觅背后",
-      "time": "Fri, 25 Dec 2026 11:50:43",
-      "summary": "本文来自微信公众号： 巨潮WAVE ，编辑：杨旭然，作者：万宁月，原文标题：《京东纾困追觅背后｜巨潮》12月22日，京东集团发布声明，宣布决定向追觅科技注资。声明里并没有把披露金额、估值和持股比例写进来，但已经把京东所看重的东西写得相当清晰",
-      "url": "https://www.huxiu.com/article/4916879.html?f=rss",
+      "title": "中国云计算，正在失去一种确定性",
+      "time": "Fri, 25 Dec 2026 23:16:16",
+      "summary": "本文来自微信公众号： 新眸 ，作者：桑明强老客户还在，下一笔生意归谁？新眸原创·作者|桑明强中国云计算行业应该很怀念字节跳动还是个大客户的日子。2019年，贵州一家名叫白山云的公司准备登陆科创板。在回复上交所的问询时，它披露了一组颇为惊人的",
+      "url": "https://www.huxiu.com/article/4917117.html?f=rss",
+      "source": "虎嗅",
+      "cat": "科技前沿"
+    },
+    {
+      "title": "深度调整期什么酒最好卖？哪款酒最赚钱？",
+      "time": "Fri, 25 Dec 2026 23:14:25",
+      "summary": "本文来自微信公众号： 湾酒观察 ，编辑：马建忠，作者：张海霞白酒调整期，酒企的战略在变，酒商的选择也在变。南都湾财社在第三十三期《西南酒价》的调研中发现，真正困扰酒商的已不只是价格涨跌，而是旧生意逻辑的松动，酒商过去靠囤名酒博差价，如今价格",
+      "url": "https://www.huxiu.com/article/4917118.html?f=rss",
       "source": "虎嗅",
       "cat": "民生社会"
     },
     {
-      "title": "南珠高铁玉林北至岑溪东段12月26日开通运营",
-      "time": "Fri, 25 Dec 2026 11:49:20",
-      "summary": "记者从国铁南宁局集团了解到，南珠高铁玉林北至岑溪东段将于12月26日开通运营，乘坐高铁从广西南宁至两广交界的岑溪市，铁路行车时间将由现在的5小时缩短至约1小时30分。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754668.shtml",
+      "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+      "time": "Fri, 25 Dec 2026 23:03:53",
+      "summary": "“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
       "source": "中国新闻网",
       "cat": "民生社会"
     },
     {
-      "title": "Moderna胞内蛋白替代疗法首次在注册性研究中取得阳性结果",
-      "time": "Fri, 25 Dec 2026 11:47:01",
-      "summary": "本文来自微信公众号： RNAScript ，作者：一一，原文标题：《mRNA平台新里程碑｜Moderna胞内蛋白替代疗法首次在注册性研究中取得阳性结果》12月24日，Moderna与意大利药企Recordati共同宣布，用于治疗丙酸血症（P",
-      "url": "https://www.huxiu.com/article/4916875.html?f=rss",
+      "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
+      "time": "Fri, 25 Dec 2026 22:58:17",
+      "summary": "编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "衡水产品吸引中外人士关注",
+      "time": "Fri, 25 Dec 2026 22:57:45",
+      "summary": "“四海相约·臻品共鉴——中外特色优品推介活动”11月27日在北京举办，乌拉圭、古巴、芬兰等国特色商品与我国国内优质好物同台展出。河北衡水携本土优质产业产品亮相，吸引中外人士关注。",
+      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "在河北李家庄感受家国情怀的传承与回响",
+      "time": "Fri, 25 Dec 2026 22:56:41",
+      "summary": "在河北李家庄感受家国情怀的传承与回响 “新中国统一战线从这里走来”各民主党派河北省委会将初心转化为行动 服务发展大局",
+      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "河北景县深耕“活”字文章",
+      "time": "Fri, 25 Dec 2026 22:56:19",
+      "summary": "闲置小学变身绿色生态高新农业实训基地，积压已久的住房难题最终寻得答案。近年来，河北省衡水市景县聚焦民众急难愁盼，创新思路、精准发力，一手唤醒沉睡闲置资产，一手攻坚历史遗留纠纷，以务实举措写好民生“活”字文章。",
+      "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755096.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+      "time": "Fri, 25 Dec 2026 22:53:49",
+      "summary": "近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+      "source": "中国新闻网",
+      "cat": "国际风云"
+    },
+    {
+      "title": "闪存先跌、内存仍紧：2027年存储芯片价格怎么走？",
+      "time": "Fri, 25 Dec 2026 22:52:44",
+      "summary": "本文来自微信公众号： 经济观察报 ，作者：郑晨烨在过去一年多同步暴涨的闪存与内存，在2026年底走向分化。2026年12月，闪存芯片的现货价格（渠道市场上随行就市的成交价）出现了一轮急跌。知名市场研究机构集邦咨询的数据显示，截至12月7日的",
+      "url": "https://www.huxiu.com/article/4917112.html?f=rss",
       "source": "虎嗅",
+      "cat": "科技前沿"
+    },
+    {
+      "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+      "time": "Fri, 25 Dec 2026 22:48:52",
+      "summary": "国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+      "source": "中国新闻网",
+      "cat": "财经动态"
+    },
+    {
+      "title": "企业志 | OpenAI：最传统的医疗迎来最强大的AI",
+      "time": "Fri, 25 Dec 2026 22:46:28",
+      "summary": "本文来自微信公众号： 山甲实验室 ，作者：你好，我们是，原文标题：《企业志 | OpenAI：最传统的医疗迎来最强大的AI》每周超过3亿人咨询健康问题，累计超过80万次医生审查模型回答。在山甲实验室今年连续8个月开展的15次患者与医生双端测",
+      "url": "https://www.huxiu.com/article/4917109.html?f=rss",
+      "source": "虎嗅",
+      "cat": "科技前沿"
+    },
+    {
+      "title": "“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！",
+      "time": "Fri, 25 Dec 2026 22:40:20",
+      "summary": "中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。基础牢不牢，既要看粮食能否稳产，也要看农民能否增收、乡村生活能否改善、基层治理能否有效。一图读懂，带你从中央农村工作会议看乡村全面振兴的持续推进！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "定调！2027，云南经济工作这么干！",
+      "time": "Fri, 25 Dec 2026 22:38:44",
+      "summary": "中新网昆明12月25日电 (刘丽慧)“全力推进实干兴滇、富民强省，以实际行动迎接党的二十一大胜利召开。”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml",
+      "source": "中国新闻网",
+      "cat": "财经动态"
+    },
+    {
+      "title": "人民论坛实评 | 遇事不慌、谋事有方、干事有效",
+      "time": "Fri, 25 Dec 2026 22:37:30",
+      "summary": "“堂堂高材生，怎么五谷都分不清？”“想打听点情况，你怎么都不了解？”一些年轻干部刚到村里，可能有过这样手足无措的窘迫。",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "民革十四届五中全会在北京召开",
+      "time": "Fri, 25 Dec 2026 22:31:15",
+      "summary": "中新网北京12月25日电 (金志成)中国国民党革命委员会第十四届中央委员会第五次全体会议于12月24日至25日在北京召开。会议的主要议题是：学习贯彻中共二十届五中全会和中央经济工作会议精神，听取和审议民革第十四届中央常务委员会工作报告、中央",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
+      "time": "Fri, 25 Dec 2026 22:28:53",
+      "summary": "中新网长春12月25日电 (记者 吕盛楠)世界哪个纬度盛产天然粉雪？世界大学生冬季运动会的冰上项目都有哪些？25日，在吉林外国语大学举行的“阅吉林 悦大冬”冰雪主题新书发布会上，现场大学生对相关冰雪知识应答自如。会上推出的33本冰雪主题图书",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+      "time": "Fri, 25 Dec 2026 22:28:49",
+      "summary": "中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
+      "source": "中国新闻网",
       "cat": "时政要闻"
     },
     {
-      "title": "就业服务有温度，更要有后劲",
-      "time": "Fri, 25 Dec 2026 11:46:38",
-      "summary": "【职引未来·就业新观察】",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754663.shtml",
+      "title": "广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设",
+      "time": "Fri, 25 Dec 2026 22:28:45",
+      "summary": "中新网南宁12月25日电 (林浩)广西壮族自治区商务厅25日介绍，今年以来，中国(广西)自由贸易试验区持续发挥沿边临港、面向东盟的区位优势，以首创性、集成式改革破解开放发展中的堵点，形成第八批自治区级制度创新成果，推动中国—东盟自贸区3.0",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
       "source": "中国新闻网",
       "cat": "民生社会"
     },
     {
-      "title": "看风景养身心，给生活添点“闲”（推动消费扩容提质）",
-      "time": "Fri, 25 Dec 2026 11:44:12",
-      "summary": "夜游长江体验焕新，旅居康养小镇加快建设，生态村提质升级，文旅康养消费新场景不断涌现……记者走进多处出游目的地，观察文旅康养消费如何为美好生活增添色彩。",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754652.shtml",
+      "title": "西藏军区总医院：聚焦使命任务 真情服务官兵",
+      "time": "Fri, 25 Dec 2026 22:27:15",
+      "summary": "中新网拉萨12月25日(西培多杰 周驿盟 张君)近日，西藏军区总医院抽组骨科、普通外科、心血管科、中医科、心理科、眼科、医学影像科等科室15名专家，其中包含多名解放军总医院代职专家，组成多学科医疗队，奔赴那曲市高原基层点位，开展为期5天巡回",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml",
       "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "官方：今冬明春广州“菜篮子”量足价稳",
+      "time": "Fri, 25 Dec 2026 22:26:57",
+      "summary": "中新网广州12月25日电 (记者 程景伟)来自广州市农业农村局25日的消息，广州今冬明春的“菜篮子”量足、样多、价稳，市民可以放心消费、安心过节。",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754991.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "杀回十强，造车大省的新对手是谁？",
+      "time": "Fri, 25 Dec 2026 22:26:41",
+      "summary": "本文来自微信公众号： 城市进化论 ，作者：刘旭强年末将至，又到了全年经济盘点窗口期。国家统计局数据显示，前11个月，全国汽车累计产量2948.4万辆，同比下降6.0%。大盘收缩之下，省份之间的位次起伏被进一步放大：安徽以333.37万辆继续",
+      "url": "https://www.huxiu.com/article/4917106.html?f=rss",
+      "source": "虎嗅",
+      "cat": "民生社会"
+    },
+    {
+      "title": "铜韵伴渔歌 云南江川第十九届开渔系列活动启幕",
+      "time": "Fri, 25 Dec 2026 22:25:41",
+      "summary": "中新网云南玉溪12月25日电 (记者 韩帅南)25日，云南省玉溪市江川区望海码头人声喧腾，一声鸣枪，40艘渔船划破星云湖碧波，第十九届开渔系列活动暨高原湖泊水产品交易会正式启幕。生态捕捞、鲜鱼交易、铜器展览、文艺展演等活动接连登场，湖鲜与铜",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml",
+      "source": "中国新闻网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "2026年最后一个好梗，为什么是做题王和大阪的恋爱CP？",
+      "time": "Fri, 25 Dec 2026 22:16:46",
+      "summary": "本文来自微信公众号： BB姬 ，作者：真新镇小茂“传说做题王做题到极限的时候，天空会重新染上蓝色，父母会重新变得和善，绿皮火车咣当咣当的噪音会被当成旅行的意义，食堂阿姨打的饭会变多，老师布置的作业会变少，丢掉的蓝牙耳机会被找到，楼下超市会有",
+      "url": "https://www.huxiu.com/article/4917105.html?f=rss",
+      "source": "虎嗅",
+      "cat": "民生社会"
+    },
+    {
+      "title": "致许同学诸君：别向这个荒诞的世界认输",
+      "time": "Fri, 25 Dec 2026 22:13:50",
+      "summary": "本文来自微信公众号： 游戏寿司 ，作者：何北航2026年岁末，一条令人痛心的消息，再次将一个年轻生命的逝去置于公众视野。一位刚刚走出名校校门、入职仅三个多月的22岁女孩，永远地离开了这个世界。在讨论任何社会问题之前，我想先向逝者表达哀悼。我",
+      "url": "https://www.huxiu.com/article/4917104.html?f=rss",
+      "source": "虎嗅",
+      "cat": "民生社会"
+    },
+    {
+      "title": "那个要当世界首富的男人，把公司从700亿搞到了50亿",
+      "time": "Fri, 25 Dec 2026 22:11:57",
+      "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室第一章：谢谢东哥2026年12月22日晚上，追觅创始人俞浩发了条朋友圈，感恩东哥和京东在追觅最困难的时候伸出援手。当天，京东集团宣布向追觅科技注资，这笔交易金额预计有20亿到30亿元，半个",
+      "url": "https://www.huxiu.com/article/4917103.html?f=rss",
+      "source": "虎嗅",
+      "cat": "民生社会"
+    },
+    {
+      "title": "芯片又涨了，这次电池电机抠成本也没用了？",
+      "time": "Fri, 25 Dec 2026 22:10:38",
+      "summary": "本文来自微信公众号： 电动星球 ，作者：木俞、毓肥，原文标题：《芯片又涨了！这次电池电机抠成本也没用了？》「内存涨价」，大概是今年车圈和数码圈最大的共鸣。不少车企高管公开表达过对内存涨价的焦虑，2026年收官之际，有人给出了更加尖锐的研判。",
+      "url": "https://www.huxiu.com/article/4917102.html?f=rss",
+      "source": "虎嗅",
+      "cat": "科技前沿"
+    },
+    {
+      "title": "两个95后，估值468亿",
+      "time": "Fri, 25 Dec 2026 22:06:18",
+      "summary": "本文来自微信公众号： 智东西 ，作者：王涵，编辑：心缘这家AI创企要做Agent的“谷歌搜索”。成立5年，融资近9亿美元，估值飙升至70亿美元！最近，一家由两个哈佛95后创办的AI搜索创企Exa，正站在聚光灯下。这家公司的来头不小，创始人是",
+      "url": "https://www.huxiu.com/article/4917101.html?f=rss",
+      "source": "虎嗅",
       "cat": "财经动态"
     },
     {
-      "title": "财政部：明年将强化重点领域民生投入保障",
-      "time": "Fri, 25 Dec 2026 11:43:24",
-      "summary": "记者从财政部了解到，2027年，我国将实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，为经济持续向新向优向好发展和社会和谐稳定提供有力保障。",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754666.shtml",
-      "source": "中国新闻网",
-      "cat": "财经动态"
-    },
-    {
-      "title": "这种宣称“更健康”的东西，很多人每天不离手，危害巨大！",
-      "time": "Fri, 25 Dec 2026 11:41:44",
-      "summary": "别被骗了！这种宣称“更健康”的东西，很多人每天不离手，危害巨大！",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754654.shtml",
-      "source": "中国新闻网",
+      "title": "同做利基存储，兆易创新在扩产，芯天下只能抢晶圆？",
+      "time": "Fri, 25 Dec 2026 22:06:09",
+      "summary": "本文来自微信公众号： 第四波 ，编辑：张猛邱慧，作者：王晨中国存储芯片厂商芯天下在12月30日就要登陆港交所了。招股书显示，公司拟发售1378.1万股H股，招股价34.40港元至51.40港元，预计募资净额约5.31亿港元，其中65%用于研",
+      "url": "https://www.huxiu.com/article/4917099.html?f=rss",
+      "source": "虎嗅",
       "cat": "民生社会"
     },
     {
-      "title": "“一码通办”，关键在做好“通”的文章",
-      "time": "Fri, 25 Dec 2026 11:40:24",
-      "summary": "新华网北京12月24日电 题：“一码通办”，关键在做好“通”的文章",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754646.shtml",
-      "source": "中国新闻网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "金观平：更加注重政策与改革一体谋划",
-      "time": "Fri, 25 Dec 2026 11:39:18",
-      "summary": "12月7日召开的中央政治局会议强调，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。这一要求，与去年中央经济工作会议提出的“必须坚持政策支持和改革创新并举”一脉相承，也延续了今年《政府工作报告》关于“强化改革举措与宏观政策协同”的部署",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754627.shtml",
-      "source": "中国新闻网",
-      "cat": "时政要闻"
-    },
-    {
-      "title": "新华社权威快报｜全国检察机关共办理公益诉讼案件136.8万件",
-      "time": "Fri, 25 Dec 2026 11:38:12",
-      "summary": "2014年10月，党的十八届四中全会立足全面依法治国战略全局，作出“探索建立检察机关提起公益诉讼制度”重大决策部署。记者从2026年12月25日在京举行的全国公益诉讼检察工作会议获悉，十二年来，公益诉讼检察实践持续深化，截至2026年11月",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754664.shtml",
-      "source": "中国新闻网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "歌剧《冷月无声》总导演分享创作理念：“去光环化”诠释英雄故事",
-      "time": "Fri, 25 Dec 2026 11:36:00",
-      "summary": "中新网福州12月25日电 (彭莉芳)“在舞台上塑造人物要‘去光环’，接近人的本真。”歌剧《冷月无声》总导演黄定山24日表示，该剧摒弃预设的英雄光环叙事，将宏大叙事扎根于真实情感，以共情打通历史与当下的精神连接。",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754660.shtml",
-      "source": "中国新闻网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "神舟、天舟、梦舟、轻舟！同名为“舟”，四种飞船有何不同？",
-      "time": "Fri, 25 Dec 2026 11:33:55",
-      "summary": "2027，“舟”“舟”精彩！",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754661.shtml",
-      "source": "中国新闻网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "【光明论坛】千方百计促进农民增收",
-      "time": "Fri, 25 Dec 2026 11:32:15",
-      "summary": "【光明论坛】",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754626.shtml",
-      "source": "中国新闻网",
+      "title": "明星GPU算力云，“塌房”了",
+      "time": "Fri, 25 Dec 2026 22:03:44",
+      "summary": "本文来自微信公众号： 智东西 ，作者：陈骏达，编辑：心缘雪球滚不动了。一座投资规模庞大的AI数据中心，还没正式建成，就先“塌房”了？智东西12月25日报道，本周一，英国《金融时报》爆料称，英国AI基础设施公司Nscale在建的Monarch",
+      "url": "https://www.huxiu.com/article/4917100.html?f=rss",
+      "source": "虎嗅",
       "cat": "民生社会"
     },
     {
       "title": "在转型升级中“强筋壮骨”",
-      "time": "Fri, 25 Dec 2026 11:28:37",
-      "summary": "【贯彻落实中央经济工作会议精神系列报道】",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754631.shtml",
-      "source": "中国新闻网",
+      "time": "Fri, 25 Dec 2026 13:51:47",
+      "summary": "【贯彻落实中央经济工作会议精神系列报道】 光明日报记者 刘坤 岁末年初，神州大地处处涌动着创新活力。 瞧，第二艘国产大型邮轮“爱达·花城号”在上海交付，我国自研第三代“雪豹”轮式车首次登陆南极；多款大模型性能实现新突破，新能源汽车、锂电池、",
+      "url": "https://news.cctv.com/2026/12/25/ARTIqLp6XQaZZwTl07xqEsqn261225.shtml",
+      "source": "央视网",
       "cat": "民生社会"
     },
     {
-      "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
-      "time": "Fri, 25 Dec 2026 11:27:07",
-      "summary": "美国总统特朗普24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754655.shtml",
-      "source": "中国新闻网",
+      "title": "千方百计促进农民增收",
+      "time": "Fri, 25 Dec 2026 13:50:14",
+      "summary": "【光明论坛】 作者：王建康（陕西省社会科学院副院长、研究员） 2026年前三季度，农村居民人均可支配收入达18809元，实际增长5.6％，快于城镇居民2个百分点，城乡居民收入差距进一步缩小，农民群众在共同富裕的道路上迈出坚实步伐。近日，中央",
+      "url": "https://news.cctv.com/2026/12/25/ARTIBdvIUD3tWZ68ree5ZNCl261225.shtml",
+      "source": "央视网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "金观平：更加注重政策与改革一体谋划",
+      "time": "Fri, 25 Dec 2026 13:49:18",
+      "summary": "12月7日召开的中央政治局会议强调，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。这一要求，与去年中央经济工作会议提出的“必须坚持政策支持和改革创新并举”一脉相承，也延续了今年《政府工作报告》关于“强化改革举措与宏观政策协同”的部署",
+      "url": "https://news.cctv.com/2026/12/25/ARTI1KYtnMKq0FClhs33IJEm261225.shtml",
+      "source": "央视网",
+      "cat": "时政要闻"
+    },
+    {
+      "title": "新华网评：“一码通办”，关键在做好“通”的文章",
+      "time": "Fri, 25 Dec 2026 13:47:41",
+      "summary": "新华网北京12月24日电 题：“一码通办”，关键在做好“通”的文章 新华网记者乌梦达、侠克 如今走进不少医院，线上挂号、扫码缴费、移动支付日益普及，“码”上就医惠及广大患者。一些患者发现，“码”越来越多，“码”后的数据却还存在着看不见的“墙",
+      "url": "https://news.cctv.com/2026/12/25/ARTI1Dm08PhNo0IMDdn8TO8b261225.shtml",
+      "source": "央视网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "应对寒潮 这些出行安全提示请关注",
+      "time": "Fri, 25 Dec 2026 13:45:28",
+      "summary": "（策划：卢俊宇 设计：周连涛）",
+      "url": "https://news.cctv.com/2026/12/25/ARTIDUAWIMUrfx0bj1V1giik261225.shtml",
+      "source": "央视网",
+      "cat": "民生社会"
+    },
+    {
+      "title": "特写丨在土耳其感受“中文热”升温",
+      "time": "Fri, 25 Dec 2026 13:42:34",
+      "summary": "新华社安卡拉12月25日电 题：在土耳其感受“中文热”升温 新华社记者霍丹彤 点开土耳其安卡拉艾兰哲安纳托利亚中学的社交媒体主页，一张照片格外引人注目：学生们围着五颜六色的展板，上面有用折叠纸扇拼成的中国龙、红灯笼和奔月的“中国仙女”。这些",
+      "url": "https://news.cctv.com/2026/12/25/ARTIFYjq85pCygiy3w4evj83261225.shtml",
+      "source": "央视网",
       "cat": "国际风云"
     },
     {
-      "title": "好生态长出致富茶（美丽中国行·探访武夷山国家公园）",
-      "time": "Fri, 25 Dec 2026 11:26:43",
-      "summary": "武夷山国家公园建设带动周边乡村茶产业发展",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754636.shtml",
-      "source": "中国新闻网",
+      "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
+      "time": "Fri, 25 Dec 2026 13:23:42",
+      "summary": "央视网消息：12月25日，深圳市公安局龙岗分局发布警情通报：12月21日，龙岗区杨宜路附近某小区发生一起高坠事件。高坠人员许某某（女，22岁），经120现场确认无生命体征。经现场勘查、走访调查，许某某符合高坠死亡特征，排除刑事案件可能。相关",
+      "url": "https://news.cctv.com/2026/12/25/ARTIBJ0bjctNaf4yemcb3dbE261225.shtml",
+      "source": "央视网",
       "cat": "时政要闻"
     },
     {
-      "title": "美加宇航员未完成空间站故障模块更换任务",
-      "time": "Fri, 25 Dec 2026 11:25:27",
-      "summary": "美国航空航天局24日表示，国际空间站两名宇航员当天进行了历时约6小时20分钟的太空行走，以更换空间站一个故障泵模块，但因拆卸过程中遇到设备卡滞，模块更换工作未能完成。",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754653.shtml",
-      "source": "中国新闻网",
+      "title": "焦点访谈｜文物归来 讲述它们背后的故事",
+      "time": "Fri, 25 Dec 2026 13:16:24",
+      "summary": "[!--begin:htmlVideoCode--]c28c565aa1034bba96110b1820147e2b,0,0,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息（焦点访谈）：最近，“万里同",
+      "url": "https://news.cctv.com/2026/12/25/ARTIPFgRa3k1W3cSSSGz1Cwa261225.shtml",
+      "source": "央视网",
       "cat": "民生社会"
     },
     {
-      "title": "“提高四摄氏度”里的温暖",
-      "time": "Fri, 25 Dec 2026 11:24:57",
-      "summary": "“提高四摄氏度”里的温暖(现场评论)",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754632.shtml",
-      "source": "中国新闻网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？",
-      "time": "Fri, 25 Dec 2026 11:24:44",
-      "summary": "本文来自微信公众号： 商战最优解 ，作者：战魔田默，原文标题：《战魔田默｜有流量、有用户、有客户，为什么明天的生意还要从头做起？》有些企业做了十年生意，第十一年还在为寻找生意而发愁；有些企业做了十年生意，第十一年的生意却可能比第一年更容易做",
-      "url": "https://www.huxiu.com/article/4916868.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "跨境养老热起来，金融服务如何接上？ 广东探索粤港澳养老金融融合发展新路径",
-      "time": "Fri, 25 Dec 2026 11:24:29",
-      "summary": "85岁的香港长者陈伯，去年3月搬进广州畅享荟养老院。港式餐饮、日常照护和医疗护理，让他北上可以延续熟悉的香港生活方式。",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-25/10754651.shtml",
-      "source": "中国新闻网",
-      "cat": "财经动态"
-    },
-    {
-      "title": "以房养老，为何十年仍跑不通？",
-      "time": "Fri, 25 Dec 2026 11:20:41",
-      "summary": "本文来自微信公众号： 长青研究社 ，编辑：苏锦华，作者：王室翱2014年，原保监会正式启动老年人住房反向抵押养老保险试点。这个当时被寄予厚望的产品，逻辑并不复杂：老人把房子抵押给保险公司，继续住在自己的房子里，同时领取长期养老资金，身故后再",
-      "url": "https://www.huxiu.com/article/4916865.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "网络安全就是AI 的下一个算力",
-      "time": "Fri, 25 Dec 2026 11:13:06",
-      "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《前瞻｜网络安全就是 AI 的下一个算力》最近几个月，科技圈出了两笔看起来不太搭界的收购。做支付的Stripe据报道以75亿美元买下AI模型路由平台OpenRouter；网络安全巨头P",
-      "url": "https://www.huxiu.com/article/4916864.html?f=rss",
-      "source": "虎嗅",
-      "cat": "科技前沿"
-    },
-    {
-      "title": "芯片出口管制，反噬美国AI芯片产业。法案限制了什么？",
-      "time": "Fri, 25 Dec 2026 11:10:00",
-      "summary": "美国参众两院推进芯片出口管制法案，法案四限AI硬件。两院压倒性支持，特朗普委婉质疑或压科技股、不利美芯片出口，更想卖非顶尖芯片给中国赚钱作筹码，但否决也可能被推翻。延缓通缩本是卖芯片给中国，管制只会逼国产替代更完善；美国或自掐最强健的苗。",
-      "url": "https://www.huxiu.com/article/4916485.html?f=rss",
-      "source": "虎嗅",
+      "title": "中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员",
+      "time": "Fri, 25 Dec 2026 13:07:10",
+      "summary": "近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。 2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批",
+      "url": "https://news.cctv.com/2026/12/25/ARTITEBt8iYcC1yeFJTon8CE261225.shtml",
+      "source": "央视网",
       "cat": "国际风云"
     },
     {
-      "title": "柯洁长文感慨AI冲击十年：别卷了",
-      "time": "Fri, 25 Dec 2026 11:07:57",
-      "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《柯洁长文感慨AI冲击十年：别卷了！》「如果连苦练几十年的手艺都能在几个月内价值归零，我们究竟还在卷什么？」这个年末，科技圈与学术界的集体焦虑，正被推向一个前所未有的临界点。黎曼",
-      "url": "https://www.huxiu.com/article/4916861.html?f=rss",
-      "source": "虎嗅",
-      "cat": "科技前沿"
-    },
-    {
-      "title": "苏州一纸“清空教室”，难治学校的“圈养”冲动",
-      "time": "Fri, 25 Dec 2026 11:05:10",
-      "summary": "本文来自微信公众号： 冰川思享号 ，作者：青柳，原文标题：《苏州一纸 “清空教室”，难治学校的“圈养”冲动》更值得深思一层的是，学校喜欢“圈养”，难道只是因为家长爱闹？学校就纯洁无辜，家长都胡搅蛮缠？据《新华日报》报道，近日，苏州市学校健康",
-      "url": "https://www.huxiu.com/article/4916859.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "内存越贵，端侧模型的生意越好做？",
-      "time": "Fri, 25 Dec 2026 11:04:25",
-      "summary": "出品｜虎嗅科技组作者｜黄天媛编辑｜苗正卿头图｜AI生成内存涨价了。对硬件厂商来说，这意味着成本上升。但面壁智能联合创始人雷升涛的感受是，客户反倒更需要他们了。他打了个比方。一套视频分析系统，原本可能需要 64GB 内存。如今内存涨价，同样的",
-      "url": "https://www.huxiu.com/article/4916858.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "大厂病与流程之死",
-      "time": "Fri, 25 Dec 2026 11:03:29",
-      "summary": "本文来自微信公众号：未知表演，作者：席凡君，头图来自：AI生成今年出了本写大厂的书，卖得比预想中好，但书评网站上的分数不高，刚看了一眼，跌到了 6.2。但另一个结果是这本书已经印了4次了。这种反差我开始有些迷惑，但现在理解了&mdash;&",
-      "url": "https://www.huxiu.com/article/4916844.html?f=rss",
-      "source": "虎嗅",
-      "cat": "民生社会"
-    },
-    {
-      "title": "12板大妖股，卷土重来",
-      "time": "Fri, 25 Dec 2026 10:59:18",
-      "summary": "本文来自微信公众号： 格隆汇APP ，作者：阿拉贡，原文标题：《12板大妖股，卷土重来！》12月25日早盘，爱丽家居再度封上涨停，报18.77元，涨幅10.02%，走出12月23日以来的三连板。截至发稿，该股成交额达4.99亿元，换手率11",
-      "url": "https://www.huxiu.com/article/4916857.html?f=rss",
-      "source": "虎嗅",
-      "cat": "财经动态"
-    },
-    {
-      "title": "供给创新撬动需求 体验式消费迎来蓬勃增长",
-      "time": "Fri, 25 Dec 2026 03:53:03",
-      "summary": "[!--begin:htmlVideoCode--]f235b033e3324894bae748476cbeb58c,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：今年以来，国货美妆行业高速",
-      "url": "https://news.cctv.com/2026/12/25/ARTIR0hXfyWUHeHCdeHVMpOf261225.shtml",
+      "title": "土耳其国产五代战机“可汗”新原型机首飞",
+      "time": "Fri, 25 Dec 2026 12:03:34",
+      "summary": "“可汗”战斗机（资料图） 土耳其航空航天工业公司24日宣布，由其主导研制的土耳其国产第五代隐形战斗机“可汗”第二架原型机当天完成首次试飞。 据土耳其航空航天工业公司声明，这架原型机“P1”当天在土耳其首都安卡拉附近的穆尔特德空军基地试飞，飞",
+      "url": "https://news.cctv.com/2026/12/25/ARTIfFecB79hQJ6zELaxpIeG261225.shtml",
       "source": "央视网",
-      "cat": "财经动态"
+      "cat": "国际风云"
     },
     {
-      "title": "购销活、价格稳、政策实 一张收购储备网护航4亿吨粮食收得快、跑得稳",
-      "time": "Fri, 25 Dec 2026 03:35:18",
-      "summary": "[!--begin:htmlVideoCode--]f3e93198c8174c03b5e2b31b1167f282,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：国家粮食和物资储备局发布，",
-      "url": "https://news.cctv.com/2026/12/25/ARTIjcesDygqMVfswmhJtBso261225.shtml",
+      "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+      "time": "Fri, 25 Dec 2026 11:57:06",
+      "summary": "[!--begin:htmlVideoCode--]8fb5d0cae63b4621ae4a9f97a5de3dbc,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：国务院新闻办",
+      "url": "https://news.cctv.com/2026/12/25/ARTIPk2a1MxQu36WdpeGjqO2261225.shtml",
       "source": "央视网",
       "cat": "时政要闻"
     },
     {
-      "title": "从准入放开到机会均等 30项硬举措给民企吃下“定心丸”",
-      "time": "Fri, 25 Dec 2026 03:22:03",
-      "summary": "[!--begin:htmlVideoCode--]688ce3ba4b0944a5a82697fadd55ae04,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：12月24日，国家发展改革",
-      "url": "https://news.cctv.com/2026/12/25/ARTIdU62jFLFDX4rIgYlgRuE261225.shtml",
+      "title": "【党旗在基层一线高高飘扬】冰雪橙园里的抢收接力",
+      "time": "Fri, 25 Dec 2026 11:56:59",
+      "summary": "[!--begin:htmlVideoCode--]9f5668d21eca429e85933bafcebce091,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：近日，我国中",
+      "url": "https://news.cctv.com/2026/12/25/ARTINvSiIWZJSgwtRbAesWGO261225.shtml",
       "source": "央视网",
       "cat": "民生社会"
     },
     {
-      "title": "古巴说反对特立尼达和多巴哥与古巴断交",
-      "time": "Fri, 25 Dec 2026 03:20:21",
-      "summary": "古巴外交部24日发表声明，强烈反对特立尼达和多巴哥政府决定与古巴断绝外交关系，称其毫无正当理由。 当天，特立尼达和多巴哥外交和加勒比共同体事务部在社交媒体上发布消息称，政府已决定降低与古巴的外交关系级别。该决定即日生效。（总台记者 冯丽 肖",
-      "url": "https://news.cctv.com/2026/12/25/ARTIniSQabt69LaDZtF63aJB261225.shtml",
-      "source": "央视网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "补助发放到位、走访关爱上门 以暖心举措守护困难群众安心过节",
-      "time": "Fri, 25 Dec 2026 03:09:46",
-      "summary": "[!--begin:htmlVideoCode--]a757a6a083dc4783af831a21dacd6ff6,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：为切实改善困难群众基本生活",
-      "url": "https://news.cctv.com/2026/12/25/ARTIdc85JemeIvNTgj9fbth5261225.shtml",
-      "source": "央视网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "南昌：湿地水杉色彩斑斓",
-      "time": "Fri, 25 Dec 2026 03:05:26",
-      "summary": "南昌：湿地水杉色彩斑斓 12月24日，江西南昌县雄溪河湿地公园层林尽染，连片的水杉由黄泛红，在冬日阳光映照下层次分明、色彩斑斓，游客徜徉其中感受怡人冬景。视觉中国 南昌：湿地水杉色彩斑斓 12月24日，江西南昌县雄溪河湿地公园层林尽染，连片",
-      "url": "https://photo.cctv.com/2026/12/25/PHOAnGmPZeUG0NDnhv3jIhc8261225.shtml",
-      "source": "央视网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "西藏定日：珠峰晴雪风光",
-      "time": "Fri, 25 Dec 2026 03:03:42",
-      "summary": "西藏定日：珠峰晴雪风光 12月24日，西藏定日珠峰一带，喜马拉雅群峰在冬日澄澈天幕下雪岭连绵，与褐黄高原山脊、残雪谷地层层铺展，组图记录珠峰山区冬日壮美画卷。视觉中国 西藏定日：珠峰晴雪风光 12月24日，西藏定日珠峰一带，喜马拉雅群峰在冬",
-      "url": "https://photo.cctv.com/2026/12/25/PHOARetLr4pgNFOFAi59nVaI261225.shtml",
-      "source": "央视网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "年度最大满月亮相天宇",
-      "time": "Fri, 25 Dec 2026 03:01:13",
-      "summary": "年度最大满月亮相天宇 这是12月24日在黑龙江省哈尔滨市拍摄的月亮。 12月24日9时28分，2026年度最大满月登场。这也是全年距离地球最近的一次满月，视直径约33.5角分，看起来最大。 新华社发（刘大鹏摄） 年度最大满月亮相天宇 这是1",
-      "url": "https://photo.cctv.com/2026/12/25/PHOAvVaP7ennoexPoM2C05q0261225.shtml",
-      "source": "央视网",
-      "cat": "民生社会"
-    },
-    {
-      "title": "明年元旦正式实施！百余种新药进医保，带来哪些利好？",
-      "time": "Fri, 25 Dec 2026 02:43:54",
-      "summary": "[!--begin:htmlVideoCode--]30686e66fcf94ce3af6253549bba04cf,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：2027年1月1日，新版国",
-      "url": "https://news.cctv.com/2026/12/25/ARTIqUuvoUvx4yKimz8JRyrW261225.shtml",
-      "source": "央视网",
-      "cat": "时政要闻"
-    },
-    {
-      "title": "从“看起来很惊喜”到“好用” 医疗AI如何跨越“最后一公里”",
-      "time": "Fri, 25 Dec 2026 02:35:32",
-      "summary": "[!--begin:htmlVideoCode--]14e9a3df87b7469e9290ccdb1a01279f,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息：今年以来，我国分批布局建",
-      "url": "https://news.cctv.com/2026/12/25/ARTIlGJeH7XecEiQwuzB23Tv261225.shtml",
+      "title": "神舟二十四号载人飞行任务满一个月 多项科学实验高效推进",
+      "time": "Fri, 25 Dec 2026 11:56:53",
+      "summary": "[!--begin:htmlVideoCode--]089c221735004c33bfe850defd39dfd2,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：12月25日",
+      "url": "https://news.cctv.com/2026/12/25/ARTIh6QEEgYZgqW1BrmUOhBd261225.shtml",
       "source": "央视网",
       "cat": "科技前沿"
     },
     {
-      "title": "各地冰雪经济持续升温 激发冬季消费活力",
-      "time": "Fri, 25 Dec 2026 02:29:09",
-      "summary": "[!--begin:htmlVideoCode--]b514188aef234929859b5980c88762b2,0,1,16:9,newPlayer[!--end:htmlVideoCode--]央视网消息：进入冬季以来，各地深挖冰雪",
-      "url": "https://news.cctv.com/2026/12/25/ARTInUUSqLJuJxFvJyGesWpF261225.shtml",
+      "title": "国家推出30项举措促进民营经济高质量发展",
+      "time": "Fri, 25 Dec 2026 11:56:48",
+      "summary": "[!--begin:htmlVideoCode--]c0ae1c96eb48479d8c98ac5275d8a0d8,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：国家发展改革",
+      "url": "https://news.cctv.com/2026/12/25/ARTI245PJs7WthlKNj1a7IGK261225.shtml",
       "source": "央视网",
-      "cat": "财经动态"
+      "cat": "时政要闻"
     },
     {
-      "title": "江苏省生态环境厅党组成员、副厅长王燕枫接受纪律审查和监察调查",
-      "time": "Fri, 25 Dec 2026 02:28:14",
-      "summary": "记者从江苏省纪委监委了解到，江苏省生态环境厅党组成员、副厅长王燕枫涉嫌严重违纪违法，目前正接受江苏省纪委监委纪律审查和监察调查。（总台记者 汤涛）",
-      "url": "https://news.cctv.com/2026/12/25/ARTIZouIi0a28hKB7dipHc2G261225.shtml",
+      "title": "2027年更加积极有效的财政政策将着力惠民生增后劲",
+      "time": "Fri, 25 Dec 2026 11:56:41",
+      "summary": "[!--begin:htmlVideoCode--]19716951e5a54c02bc367ea6fb206484,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：记者从财政部",
+      "url": "https://news.cctv.com/2026/12/25/ARTIzmk9NVf0g063PeveGzxI261225.shtml",
+      "source": "央视网",
+      "cat": "时政要闻"
+    },
+    {
+      "title": "中使馆发布关于中国公民入境洪都拉斯的注意事项提醒",
+      "time": "Fri, 25 Dec 2026 11:55:42",
+      "summary": "央视网消息：12月25日，据“领事直通车”微信公众号消息，综合近期洪都拉斯移民部门实际做法，中国驻洪都拉斯使馆提醒拟来洪中国公民务必注意以下事项： 一、针对不同访洪目的，洪方要求出示邀请函等材料并提前向移民局报备，获批后才可入境。满足免签入",
+      "url": "https://news.cctv.com/2026/12/25/ARTIXHG0UUwELfSXTGeDw9Yi261225.shtml",
       "source": "央视网",
       "cat": "民生社会"
     },
     {
-      "title": "国家卫健委等17部门发布《国家职业健康保护“十五五”规划》",
-      "time": "Fri, 25 Dec 2026 02:28:04",
-      "summary": "央视网消息：国家卫生健康委会同职业病防治工作联席会议成员单位等16个部门联合制定并印发《国家职业健康保护“十五五”规划》。 《规划》对“十五五”时期职业健康保护工作作出系统谋划，包含总体要求、重点任务和保障措施3个部分。 第一部分总体要求，",
-      "url": "https://news.cctv.com/2026/12/25/ARTIVS0jXLwuiTVmIQ8HWJyR261225.shtml",
-      "source": "央视网",
-      "cat": "时政要闻"
-    },
-    {
-      "title": "元旦假期长三角铁路预计发送旅客超1650万人次",
-      "time": "Fri, 25 Dec 2026 02:27:05",
-      "summary": "记者12月24日从中国铁路上海局集团有限公司（以下简称上铁集团）获悉，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1月4日止，共计5天。这期间长三角铁路预计发送旅客超1650万人次，日均发送旅客超330万人次；",
-      "url": "https://news.cctv.com/2026/12/25/ARTIYzL4OLdGUEdEk5371Wx2261225.shtml",
+      "title": "今年我国粮食收购达4亿吨 市场运行平稳",
+      "time": "Fri, 25 Dec 2026 11:54:07",
+      "summary": "[!--begin:htmlVideoCode--]1d3340a89c20400ab6e3e8313a01180e,0,1,16:9,newPlayer[!--end:htmlVideoCode--] 央视网消息（新闻联播）：记者从国家粮",
+      "url": "https://news.cctv.com/2026/12/25/ARTI80Dn8m8pb3Eg6ABbPosg261225.shtml",
       "source": "央视网",
       "cat": "民生社会"
     },
     {
-      "title": "最高法印发《人民法院工作发展“十五五”规划（2026—2030年）》",
-      "time": "Fri, 25 Dec 2026 02:13:29",
-      "summary": "央视网消息：据“最高人民法院”微信公众号消息，为深入贯彻党的二十届四中全会、五中全会和中央全面依法治国工作会议精神，认真贯彻习近平总书记关于人民法院工作的重要指示精神，认真落实《中华人民共和国国民经济和社会发展第十五个五年规划纲要》《法治中",
-      "url": "https://news.cctv.com/2026/12/25/ARTIx6QXjYuTfJhijMQnqYVi261225.shtml",
-      "source": "央视网",
-      "cat": "时政要闻"
-    },
-    {
-      "title": "《“学位+急需高层次人才培养专项”管理办法（试行）》发布",
-      "time": "Fri, 25 Dec 2026 01:47:24",
-      "summary": "央视网消息：据教育部网站消息，近日，国务院学位委员会印发了《“学位+急需高层次人才培养专项”管理办法（试行）》。详情如下： “学位+急需高层次人才培养专项” 管理办法（试行） 第一章 总则 第一条 根据《教育强国建设规划纲要（2024—20",
-      "url": "https://news.cctv.com/2026/12/25/ARTIdWQJZEEJ1Psn0cWAnfcs261225.shtml",
-      "source": "央视网",
-      "cat": "时政要闻"
-    },
-    {
-      "title": "1.5cm肺结节2年后确诊肺癌",
+      "title": "警方通报许某某高坠死亡",
       "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "118.9万",
-      "url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
+      "cat": "时政要闻",
+      "heat": "281.3万",
+      "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1",
       "time": "2026-12-25"
     },
     {
-      "title": "A股",
+      "title": "人民日报评上海打车新规",
       "source": "微博热搜",
-      "cat": "财经动态",
-      "heat": "117.5万",
-      "url": "https://s.weibo.com/weibo?q=A%E8%82%A1",
+      "cat": "时政要闻",
+      "heat": "105.7万",
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84",
       "time": "2026-12-25"
     },
     {
-      "title": "城市更新让老百姓住得更舒心",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "105.4万",
-      "url": "https://s.weibo.com/weibo?q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "王楚然把金晨拉到大家中间",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "103.3万",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%8A%E9%87%91%E6%99%A8%E6%8B%89%E5%88%B0%E5%A4%A7%E5%AE%B6%E4%B8%AD%E9%97%B4",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "京东2026年终奖公告",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "100.3万",
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "文吉儿疑似对厉娜说你好意思吗",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "93.0万",
-      "url": "https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E7%96%91%E4%BC%BC%E5%AF%B9%E5%8E%89%E5%A8%9C%E8%AF%B4%E4%BD%A0%E5%A5%BD%E6%84%8F%E6%80%9D%E5%90%97",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "开封清明上河园提前过年啦",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "86.6万",
-      "url": "https://s.weibo.com/weibo?q=%E5%BC%80%E5%B0%81%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%AD%E6%8F%90%E5%89%8D%E8%BF%87%E5%B9%B4%E5%95%A6",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "七旬老人贷款买880万保险无力续保",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "59.6万",
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%83%E6%97%AC%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "王昭君首个无双皮肤梦江南",
-      "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "56.2万",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%98%AD%E5%90%9B%E9%A6%96%E4%B8%AA%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4%E6%A2%A6%E6%B1%9F%E5%8D%97",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "美国孕妇吸毒后身体歪曲似丧尸",
+      "title": "英国首相称希望学习中国",
       "source": "微博热搜",
       "cat": "国际风云",
-      "heat": "54.2万",
-      "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8",
+      "heat": "81.3万",
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%A7%B0%E5%B8%8C%E6%9C%9B%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%9B%BD",
       "time": "2026-12-25"
     },
     {
-      "title": "王者荣耀 梦江南无双皮肤",
+      "title": "我家门前贾鲁河",
       "source": "微博热搜",
       "cat": "今日热榜",
-      "heat": "50.8万",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%20%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4",
+      "heat": "61.2万",
+      "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%AE%B6%E9%97%A8%E5%89%8D%E8%B4%BE%E9%B2%81%E6%B2%B3",
       "time": "2026-12-25"
     },
     {
-      "title": "华为财经22岁女员工疑遭霸凌跳楼",
-      "source": "微博热搜",
-      "cat": "财经动态",
-      "heat": "49.5万",
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E8%B4%A2%E7%BB%8F22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E8%B7%B3%E6%A5%BC",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "金晨团队让她不要再提节目了",
+      "title": "金晨曾回应庆余年2叶灵儿换角事件",
       "source": "微博热搜",
       "cat": "今日热榜",
-      "heat": "48.8万",
-      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86",
+      "heat": "60.2万",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6",
       "time": "2026-12-25"
     },
     {
-      "title": "华为财经",
-      "source": "微博热搜",
-      "cat": "财经动态",
-      "heat": "47.6万",
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E8%B4%A2%E7%BB%8F",
-      "time": "2026-12-25"
-    },
-    {
-      "title": "年终奖10万到账",
+      "title": "后会友期 芒果赚翻了",
       "source": "微博热搜",
       "cat": "今日热榜",
-      "heat": "45.1万",
-      "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6",
+      "heat": "44.1万",
+      "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86",
       "time": "2026-12-25"
     },
     {
-      "title": "华为供应商被虐到崩溃",
+      "title": "第一批严重依赖AI者已经出现了",
       "source": "微博热搜",
       "cat": "科技前沿",
-      "heat": "43.3万",
-      "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83",
+      "heat": "42.6万",
+      "url": "https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86",
       "time": "2026-12-25"
     },
     {
-      "title": "王楚然星光大赏邀请函就是午餐肉",
+      "title": "打歌2026来跨年舞台打歌了",
       "source": "微博热搜",
       "cat": "今日热榜",
-      "heat": "43.2万",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%82%80%E8%AF%B7%E5%87%BD%E5%B0%B1%E6%98%AF%E5%8D%88%E9%A4%90%E8%82%89",
+      "heat": "39.5万",
+      "url": "https://s.weibo.com/weibo?q=%E6%89%93%E6%AD%8C2026%E6%9D%A5%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E6%89%93%E6%AD%8C%E4%BA%86",
       "time": "2026-12-25"
     },
     {
-      "title": "张泉灵成一汽大众车主嘴替",
+      "title": "李雪琴跟刘浩存一样瘦",
       "source": "微博热搜",
       "cat": "今日热榜",
-      "heat": "42.2万",
-      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%B3%89%E7%81%B5%E6%88%90%E4%B8%80%E6%B1%BD%E5%A4%A7%E4%BC%97%E8%BD%A6%E4%B8%BB%E5%98%B4%E6%9B%BF",
+      "heat": "39.2万",
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6",
       "time": "2026-12-25"
     },
     {
-      "title": "山东一新娘名为主父洪静",
+      "title": "韩国人为何爱生娃了",
       "source": "微博热搜",
-      "cat": "今日热榜",
-      "heat": "41.4万",
-      "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99",
+      "cat": "国际风云",
+      "heat": "30.5万",
+      "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD%E4%BA%BA%E4%B8%BA%E4%BD%95%E7%88%B1%E7%94%9F%E5%A8%83%E4%BA%86",
       "time": "2026-12-25"
     },
     {
-      "title": "研究生培养新方式来了",
+      "title": "前大厂CEO谈员工用AI写年终总结",
       "source": "微博热搜",
       "cat": "科技前沿",
-      "heat": "36.2万",
-      "url": "https://s.weibo.com/weibo?q=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86",
+      "heat": "30.3万",
+      "url": "https://s.weibo.com/weibo?q=%E5%89%8D%E5%A4%A7%E5%8E%82CEO%E8%B0%88%E5%91%98%E5%B7%A5%E7%94%A8AI%E5%86%99%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "郭士强在哈德森球衣退役仪式上致辞",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "30.0万",
+      "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%9C%A8%E5%93%88%E5%BE%B7%E6%A3%AE%E7%90%83%E8%A1%A3%E9%80%80%E5%BD%B9%E4%BB%AA%E5%BC%8F%E4%B8%8A%E8%87%B4%E8%BE%9E",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "认不出张佳宁了",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "29.4万",
+      "url": "https://s.weibo.com/weibo?q=%E8%AE%A4%E4%B8%8D%E5%87%BA%E5%BC%A0%E4%BD%B3%E5%AE%81%E4%BA%86",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "金晨 工作人员",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "29.1万",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%20%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "章子怡芭莎封面被吐槽像网红",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "28.6万",
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "黄多多 小孩装大人",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "28.2万",
+      "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A%20%E5%B0%8F%E5%AD%A9%E8%A3%85%E5%A4%A7%E4%BA%BA",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "保洁大叔直播包饺子赞助超一年工资",
+      "source": "微博热搜",
+      "cat": "民生社会",
+      "heat": "27.7万",
+      "url": "https://s.weibo.com/weibo?q=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "白小纯发文",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "27.3万",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%91%E6%96%87",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "剧版哈利波特 好看",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "27.0万",
+      "url": "https://s.weibo.com/weibo?q=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E5%A5%BD%E7%9C%8B",
+      "time": "2026-12-25"
+    },
+    {
+      "title": "马天宇回应张萌喊话",
+      "source": "微博热搜",
+      "cat": "今日热榜",
+      "heat": "26.5万",
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E5%BC%A0%E8%90%8C%E5%96%8A%E8%AF%9D",
       "time": "2026-12-25"
     },
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "新华述评丨聚焦群众急难愁盼 扎实办好民生实事",
-      "url": "https://www.news.cn/politics/20261225/6b42a672d660427197861624ae06719a/c.html",
+      "title": "以词巡“游”：2026文旅热点回眸",
+      "url": "https://www.news.cn/politics/20261225/cb3a8dcfe3e34d93a9b04dedeecd3e4a/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "科技前沿",
+      "title": "创意微视频丨中国机器人2026：这一年有多忙？",
+      "url": "https://www.news.cn/tech/20261225/f34edf7373964bb0918bb9c44960a9cb/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "2026，向海延伸的通道，见证两岸民心相向",
+      "url": "https://www.news.cn/tw/20261225/3ecfa31aa47941f38f27b38be0c0deb7/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "国之称富者，在乎丰民",
-      "url": "https://www.news.cn/politics/20261225/6b42a672d660427197861624ae06719a/c.html",
+      "title": "拾古纪丨万里同归 国宝回家",
+      "url": "https://www.news.cn/politics/20261225/1353f6c4736043778550c8f35208d9ac/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "2027年贺岁金银纪念币发行",
+      "url": "https://www.news.cn/photo/20261225/2a93cc9ade674e3791e9f5f577381039/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "年终稿丨冬奥之年见证中国冰雪运动进阶",
+      "url": "https://www.news.cn/sports/20261225/126eeb95d0fb49ceb13259ba77c8539e/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "科技前沿",
+      "title": "年度最大满月亮相冬夜 一组“超级月亮”靓照来袭",
+      "url": "https://www.news.cn/tech/20261225/5d1c55555a9d4b61953edf71e4bfc12b/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "在场丨从塔什干到北京，这位中亚医生来华“取经”",
+      "url": "https://www.news.cn/world/20261225/d6a0b5a84891427b8b7961039b44bae4/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "我的光影故事丨在“仙境海岸”触摸中国经济脉动",
+      "url": "https://www.news.cn/fortune/20261225/f291699cf4ad41cd967461cf8f212bf3/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "奥林匹克运动2026年度观察：改革背后的治理之变",
+      "url": "https://www.news.cn/sports/20261225/df34bd7e769a4073908606b3db6c150b/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
@@ -2969,192 +3041,392 @@
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "风帆永继 南海千年 一个记者的南海八问",
-      "url": "https://www.news.cn/politics/20261225/a3e146f7db4d4141bca772f54e8a55a8/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "小虫可见大生态，探访武夷山昆虫驿",
-      "url": "https://www.news.cn/politics/20261225/ec0fb3a196574e25b299a45915e1831d/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "财政部：明年财政既要持续用力更要突出提效",
-      "url": "https://www.news.cn/fortune/20261225/59f0caa459244c47867217854c58d226/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "强化重点领域民生投入保障",
-      "url": "https://www.news.cn/fortune/20261225/b4f3f2216ef04d3a8087c04ee05d0a5c/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "明年楼市怎么稳？看懂住建部的新部署",
-      "url": "https://www.news.cn/fortune/20261225/4cd4bfbb8dfd482198989b310c69e22e/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "2027年中央企业怎么干？国资委划定六大重点任务",
-      "url": "https://www.news.cn/fortune/20261225/19a3f20649124da798cfa8059290ce6c/c.html",
+      "title": "多为视点·南极科考丨约2000吨重的“包裹”，南极怎么收？",
+      "url": "https://www.news.cn/politics/20261225/10a001758aac4c60a6daf657290114cd/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "民生社会",
-      "title": "全国检察机关共办理公益诉讼案件136.8万件",
-      "url": "https://www.news.cn/legal/20261225/c547c4c9080741e39f4c34d61783db0d/c.html",
+      "title": "追光｜这里少雪，冰雪热度为何居高不下？",
+      "url": "https://www.news.cn/sports/20261225/32b8e1614faf4c96a81c9baafaf32e0d/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "科技前沿",
+      "title": "创意微视频丨一人公司：我的“员工”是AI",
+      "url": "https://www.news.cn/tech/20261225/a7089c1c77b748b985fc34fa5bd8d4f1/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "年末寒潮最冷时段到来 冰冻线南压",
+      "title": "讲深讲透、可感可及",
+      "url": "https://www.news.cn/politics/20261225/ba50b3f68ef14856b85264c4c26ea50d/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "财政政策如何更积极有效 解读明年财政工作新看点",
+      "url": "https://www.news.cn/fortune/20261225/91836593af3f40e989a8eb85e882c730/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "新华快评丨以“有效”为标尺 管好国家“钱袋子”",
+      "url": "https://www.news.cn/politics/20261225/34a747e7f8bd4f0da780a206d5c380ed/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "2026，多维度盘点大国粮仓厚实家底",
+      "url": "https://www.news.cn/politics/20261225/501d637f90cc43988144698f515505bb/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "中国人民银行：推动货币政策操作框架改革完善",
+      "url": "https://www.news.cn/fortune/20261225/3d817065521d4557969e520379e2f730/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "中国大洋101航次，起航",
+      "url": "https://www.news.cn/world/20261225/967697d3f12b4cf4aaf97a1fef5a0e8d/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "前11个月我国高技术产业吸收外资同比增长26.5%",
+      "url": "https://www.news.cn/fortune/20261225/daa75ae60e3942c0b1fbaad5e87ca217/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "事关县城黑臭水体治理，多部门将开展联合攻坚",
+      "url": "https://www.news.cn/politics/20261225/79a225591989404fbc6e5808b45d843f/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+      "url": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "中缅泰警方合作在妙瓦底抓获478名涉诈犯罪嫌疑人",
+      "url": "https://www.news.cn/world/20261225/a2981c12748c46ed8f42f6a5b6859c0f/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "国际社会坚持一个中国原则的基本格局不可撼动",
+      "url": "https://www.news.cn/world/20261225/fb3627840bbe49be8587350fc5df45c5/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "日本推动设立“慰灵碑”行径公然践踏人类良知",
+      "url": "https://www.news.cn/world/20261225/9227c56cead4485e9265ea72c903bf1f/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "年末寒潮最冷时段到来",
       "url": "https://www.news.cn/politics/20261225/98202cec13fd4fa8bb17617ec8fae6b9/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "荷兰禁止销售美国元宇宙公司多款智能眼镜",
-      "url": "https://www.news.cn/world/20261225/dd560f92549f42d68c2e94d5b8af5957/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
       "cat": "民生社会",
-      "title": "公安机关依法严打元旦春节期间食品领域突出犯罪",
-      "url": "https://www.news.cn/legal/20261225/13821854c32e4ef6ac62a576c7310733/c.html",
+      "title": "黑龙江最低温将降至-41°C",
+      "url": "https://www.news.cn/local/20261225/df2084301af2454ba3dfc07cfb5404ee/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "石谋军任黑龙江省委副书记、省政府党组书记",
-      "url": "https://www.news.cn/politics/20261225/f27dc39c03f24fa4baed36cdb79c85a2/c.html",
+      "title": "这些出行安全提示请关注",
+      "url": "https://www.news.cn/politics/20261225/f39103e6008e4845a85f07b685abf444/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "财经动态",
-      "title": "拓宽市场空间 零食赛道比拼“鲜”意",
-      "url": "https://www.news.cn/fortune/20261225/5dd43fa00d67479799f1ebb5d370b40b/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "从“一次心动”到“长期复购”情绪消费这样撬动大市场",
-      "url": "https://www.news.cn/fortune/20261225/ee461c80a19647b2b11e3682f9fccebf/c.html",
+      "title": "报告显示：中国持续保持全球第一制造大国地位",
+      "url": "https://www.news.cn/fortune/20261225/78a6a767ab574bf5b1a99c4faa867bb5/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "“最佳旅游乡村”总数居首 中国乡村何以成“旅游范本”",
-      "url": "https://www.news.cn/politics/20261225/cd53a5ca8597402cb2fc287057a26037/c.html",
+      "title": "中共中央组织部下发通知要求在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动",
+      "url": "https://www.news.cn/politics/20261225/833f535ef83842cd9d11def57ce9fa28/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "全国公益诉讼检察工作会议在京召开",
+      "url": "https://www.news.cn/politics/20261225/9bc48fae951c47828debe2e593e158ee/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "民革十四届五中全会在京举行",
+      "url": "https://www.news.cn/politics/20261225/757dc27fcba345248784e50bc3f18757/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "谌贻琴在湖北调研",
+      "url": "https://www.news.cn/politics/20261225/e23712ea3f09474bb7b85d20434e13f5/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "黄河干流封河超630千米 水利部部署防凌工作",
+      "url": "https://www.news.cn/politics/20261225/e581b6b8752a4bb58a3119bef0312cb4/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
+      "url": "https://www.news.cn/politics/20261225/744b3dfa4229481bae2993e5cb120456/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "证监会：加强资信评级机构备案管理",
+      "url": "https://www.news.cn/fortune/20261225/6981ba5dc2c54fe3b30836b9df837bc4/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "国家邮政局对中通快递开展行政约谈",
+      "url": "https://www.news.cn/politics/20261225/9f8dda15eb1c4f8dab01e675117fc2cf/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "多用途预付卡新规明年6月1日起施行",
+      "url": "https://www.news.cn/fortune/20261225/24fcb40b751949dfae0a91ccec04f974/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "“五老”代表讲述关心下一代的责任与担当",
+      "url": "https://www.news.cn/politics/20261225/846afeb67aae40c1bf5f0d28e0fc4618/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "俄外交部：俄中合作取得了令人瞩目的成果",
-      "url": "https://www.news.cn/world/20261225/6b178cd9363549978a4a7989ecc9b3ff/c.html",
+      "title": "外交部：美方应立即停止对古巴的武力威胁",
+      "url": "https://www.news.cn/world/20261225/01b29fecddaf4910b7af29cff587b5df/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "日本2027财年防卫预算达13万亿日元创新高",
-      "url": "https://www.news.cn/world/20261225/d8770ada5dcb49b0aba6300849dbc238/c.html",
+      "title": "日本新政党自由党成立",
+      "url": "https://www.news.cn/world/20261225/4be20bee5c7f454f9b2be4fcef8c04a1/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "特朗普称不允许古巴对美国构成“任何威胁”",
-      "url": "https://www.news.cn/world/20261225/17440a1030f041f8934a38b4d4251a0a/c.html",
+      "title": "法国内政部信息系统遭网络攻击",
+      "url": "https://www.news.cn/world/20261225/a4fcca42fe9143b2bb33f7a1c111992f/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "日方制裁",
-      "url": "https://www.news.cn/world/20261225/3faf1089be7448dbb3dcaaff25d9d6a6/c.html",
+      "title": "伊朗宣布将澳大利亚海军列为“恐怖组织”",
+      "url": "https://www.news.cn/world/20261225/a8dc3420d8364ec1874ec959a2f1648f/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "苏丹称遭到来自埃塞境内的无人机袭击",
-      "url": "https://www.news.cn/world/20261225/cb3ad63e87a543eeb0c5013f4059dc8e/c.html",
+      "title": "俄称乌方违反停火规定 乌称双方爆发百余次战斗",
+      "url": "https://www.news.cn/world/20261225/4c5adae082184d32a55510bd53c64c48/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "英国新禁烟法新年生效  违者最低罚200英镑",
+      "url": "https://www.news.cn/world/20261225/dca52e4b63584282a270ddc80d68b6dc/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "语必关风始动人",
+      "url": "https://www.news.cn/politics/20261225/965985074a27467983f60210c067741b/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "民生社会",
-      "title": "河南三门峡：冬日黄河湿地飞鸟翔集",
-      "url": "https://www.news.cn/photo/20261225/1381ebb5fba649b388890bbb53f9d2d5/c.html",
+      "title": "哈尔滨街头，来了群穿“燕尾服”的小家伙",
+      "url": "https://www.news.cn/local/20261225/3527d301a98241e597a0cba35360c29a/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "民生社会",
-      "title": "探访俄罗斯科米共和国传统村落",
-      "url": "https://www.news.cn/photo/20261225/5c4213b755ba4824bdd4dada10415e19/c.html",
+      "title": "福建周宁：山区县崛起不锈钢产业集群",
+      "url": "https://www.news.cn/photo/20261225/5f8cd2823cf94b88a49d1af141c5fc64/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "民生社会",
-      "title": "意大利罗马：节日缤纷",
-      "url": "https://www.news.cn/photo/20261225/ffbc4e3172d547db8b80757f4f3d72c8/c.html",
+      "title": "广西融安：小金桔做成大产业",
+      "url": "https://www.news.cn/photo/20261225/b079bf81e7484aa29e184ec0b2c90cd1/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "“冰浮小龙虾”亮相哈尔滨",
+      "url": "https://www.news.cn/photo/20261225/4fcb6d8639ba4575b9c02e6b7bce02c9/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "当千年徽墨邂逅青春力量",
+      "url": "https://www.news.cn/photo/20261225/4dabbec21eae42f9aa7d64cd42a9955d/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "山乡年味大集喜迎新年",
+      "url": "https://www.news.cn/photo/20261225/e073a39f6c9d456f843ebc2862dab119/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "河北丰润：推动装备制造产业高质量发展",
+      "url": "https://www.news.cn/photo/20261225/6d357146ad4941e4b66935cfb9213d68/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "科技前沿",
+      "title": "唠科丨2026，中国科技创新惠及世界",
+      "url": "https://www.news.cn/tech/20261225/2c10f5ba266240538691ed0615c10408/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "财经动态",
+      "title": "财经慧说丨明年，国家的钱这样花",
+      "url": "https://www.news.cn/fortune/20261225/80a3007e04a14c2b8b7e484267fe1a1a/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "文旅新探丨洋楼未老，光阴常新",
+      "url": "https://www.news.cn/local/20261225/df0086b5c12d4d7f9af953a6b96a1176/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "守阁天一",
+      "url": "https://www.news.cn/local/20261225/2c0b79bd4c9f4fc4889e9971d8c7d0c2/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "寻问辽塔",
+      "url": "https://www.news.cn/local/20261225/7a4e73a70e8d46c9a4eaebb510e83e2d/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "特写丨在土耳其感受“中文热”升温",
-      "url": "https://www.news.cn/world/20261225/3c70692d55714f3b8998c312fb8a27cd/c.html",
-      "time": "2026-12-25",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "记者手记丨“猪湾事件”幸存者的战争记忆",
-      "url": "https://www.news.cn/world/20261225/eb14f8c5a9cd4b33abfa0038c6c7f6ca/c.html",
+      "title": "记者手记丨圣诞节与流浪汉的床",
+      "url": "https://www.news.cn/world/20261225/c544413cbf574263b3968b4042553cdb/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
@@ -3169,8 +3441,24 @@
     {
       "source": "新华网(news.cn)",
       "cat": "时政要闻",
-      "title": "中国南方电网有限责任公司董事、党组副书记任职",
-      "url": "https://www.news.cn/politics/20261225/55e3142823564a8bbccbba6c56919b5d/c.html",
+      "title": "石谋军任黑龙江省委副书记、省政府党组书记",
+      "url": "https://www.news.cn/politics/20261225/f27dc39c03f24fa4baed36cdb79c85a2/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "赵东斌同志任山东省委常委",
+      "url": "https://www.news.cn/politics/20261225/a08420db3dd043be99ab19f4d4a54fa9/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "蒋文虎任中国一汽党委常委、副总经理",
+      "url": "https://www.news.cn/politics/20261225/3808ed0e20de4c9b9370337558ff9db3/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
@@ -3187,6 +3475,22 @@
       "cat": "科技前沿",
       "title": "大模型收费这笔账怎么算",
       "url": "https://www.news.cn/tech/20261225/f357646cb57c4d0fa4236b4e5c9129aa/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "科技前沿",
+      "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
+      "url": "https://www.news.cn/tech/20261225/488a844ddcb94ebeaad8781f2fd294fd/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "“最佳旅游乡村”总数居首 中国乡村何以成“旅游范本”",
+      "url": "https://www.news.cn/politics/20261225/cd53a5ca8597402cb2fc287057a26037/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
@@ -3249,6 +3553,14 @@
     {
       "source": "新华网(news.cn)",
       "cat": "民生社会",
+      "title": "公安机关依法严打元旦春节期间食品领域突出犯罪",
+      "url": "https://www.news.cn/legal/20261225/72c4382744564ecbabacc87e053c479e/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
       "title": "长图丨荆楚“桥”世界",
       "url": "https://www.news.cn/local/20261225/5d0187b8269a4c37b88ad822c6a51471/c.html",
       "time": "2026-12-25",
@@ -3257,33 +3569,121 @@
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
-      "url": "https://www.news.cn/world/20261225/7f12a64d111940559346ce2f83ba3f21/c.html",
+      "title": "欧洲圣诞消费承压　经济复苏挑战重重",
+      "url": "https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html",
       "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "新华社推出系列报道“看中国”",
-      "url": "https://www.news.cn/politics/20261224/95e6ffb2108f41b3b2eda5b09c3d698a/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "通江达海气象新——平陆运河通航百日记",
-      "url": "https://www.news.cn/fortune/20261224/f83232f13e694115aeb987d0be70dc2f/c.html",
-      "time": "2026-12-24",
+      "cat": "国际风云",
+      "title": "探访俄罗斯科米共和国传统村落",
+      "url": "https://www.news.cn/world/20261225/b9175b99c19c48eaad3e1a1b96c451cc/c.html",
+      "time": "2026-12-25",
       "summary": ""
     },
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "2026年“中非人文交流年”回望：相知无远近 万里尚为邻",
-      "url": "https://www.news.cn/world/20261224/b3f82d08199643ce8285b3d15a140242/c.html",
-      "time": "2026-12-24",
+      "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.news.cn/world/20261225/d03429ed26c745a5870dd319fbd56da8/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "特朗普称不允许古巴对美国构成“任何威胁”",
+      "url": "https://www.news.cn/world/20261225/17440a1030f041f8934a38b4d4251a0a/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "古巴国家主席：必须继续加强战备应对威胁",
+      "url": "https://www.news.cn/world/20261225/9d7d7a2a0e9342e8a0aa4720a1cde333/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+      "url": "https://www.news.cn/world/20261225/05ec259918d64a089cd2790239447039/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "俄外交部：不会对日方扩充攻击能力等举动坐视不理",
+      "url": "https://www.news.cn/world/20261225/dfd12bc191424d238d1e6c1bfa3a6dd3/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "通胀阴影笼罩北美圣诞购物季",
+      "url": "https://www.news.cn/world/20261225/4e0916f45b7a4528acfea67b7fd6c5ea/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "欧洲圣诞消费承压",
+      "url": "https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "伊拉克领海内油轮连遭无人机袭击　损失数亿美元",
+      "url": "https://www.news.cn/world/20261225/d73c38c11ada4571ac4c67525ab9ca2e/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "无视批评 五角大楼继续支援移民执法",
+      "url": "https://www.news.cn/world/20261225/886233f3adaf46aaa3307543142078bf/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "日方制裁",
+      "url": "https://www.news.cn/world/20261225/3faf1089be7448dbb3dcaaff25d9d6a6/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "荷兰禁止销售美国元宇宙公司多款智能眼镜",
+      "url": "https://www.news.cn/world/20261225/dd560f92549f42d68c2e94d5b8af5957/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "记者手记丨“猪湾事件”幸存者的战争记忆",
+      "url": "https://www.news.cn/world/20261225/eb14f8c5a9cd4b33abfa0038c6c7f6ca/c.html",
+      "time": "2026-12-25",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "通讯丨中国菌草扎根斐济",
+      "url": "https://www.news.cn/world/20261225/65c097086f014a5e857d3887d6ba819c/c.html",
+      "time": "2026-12-25",
       "summary": ""
     },
     {
@@ -3296,257 +3696,9 @@
     },
     {
       "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员",
-      "url": "https://www.news.cn/world/20261224/739764d7c4b348f9908fad1ec45da7b7/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "西渝高铁康渝段铺轨工程正式启动",
-      "url": "https://www.news.cn/photo/20261224/e97fa4858c1d4d9ea52498a5f67bf826/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
       "cat": "财经动态",
-      "title": "身边的·消费新潮丨一艘邮轮，让“流量”变“留量”",
-      "url": "https://www.news.cn/fortune/20261224/1bd71875633045c3b9b1ac6b15c9086d/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "平陆运河通航百日：通道红利持续释放",
-      "url": "https://www.news.cn/local/20261224/b4ee2e4ff72c4dcdad2ee2e37550bae8/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "年终报道丨2026年这些纪录被刷新",
-      "url": "https://www.news.cn/politics/20261224/212f3749d2f0416989be91d31eb53ce4/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "辛识平：城映山河，读懂自信昂扬的中国",
-      "url": "https://www.news.cn/politics/20261224/60ac46ecfd0844f9817ca132b6705129/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "中办国办：做好2027年元旦春节期间有关工作",
-      "url": "https://www.news.cn/politics/20261224/aa31dac3fcb9434d9d6478f74bdbbe2c/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "监督“护航”农文旅融合",
-      "url": "https://www.news.cn/politics/20261224/4aff74f54d834cf5844cedd69e37a196/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "十四届全国人大常委会第二十六次会议法律案前瞻",
-      "url": "https://www.news.cn/politics/20261224/257373e067454f74bac0f5f091625aee/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "医保目录“上新” 这些药纳入报销范围",
-      "url": "https://www.news.cn/politics/20261224/8cce4e236ef041cf942e04e3928aee96/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "进一步优化民营经济发展环境 多部门作出部署",
-      "url": "https://www.news.cn/fortune/20261224/c0974d0e34604c5a82f6b9faa44dcbe2/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "为何降温幅度大",
-      "url": "https://www.news.cn/politics/20261224/d57cbdbd00214285883ce11d215e7461/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "外交部：对日本自卫队官员持刀侵闯中国使馆案判决强烈不满",
-      "url": "https://www.news.cn/world/20261224/642ccc7d6b96455bb74a82d81f665e5c/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "驻日使馆：向日方提出强烈抗议",
-      "url": "https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "现场直击",
-      "url": "https://www.news.cn/world/20261224/43f5687a0a6f4f74be8e2fd57cb94653/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "科技前沿",
-      "title": "嫦娥七号、揽月一号等八次飞行任务明年将组织实施",
-      "url": "https://www.news.cn/tech/20261224/0fa58059625c430b9f7e51cc748ef627/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
-      "url": "https://www.news.cn/fortune/20261224/150d5155da434c0385bc5d48db0aa5a7/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "中外嘉宾共话政党治理的中国实践与世界意义",
-      "url": "https://www.news.cn/politics/20261224/990ea3d52f4d4d50bb8b6041449ff8ff/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "工行成功向特定对象发行A股股票",
-      "url": "https://www.news.cn/fortune/20261224/62b11119490e4fe0b1de60a93d8b4741/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "开局之年“三农”探新丨四川鱼子酱走向世界餐桌",
-      "url": "https://www.news.cn/local/20261224/2ec07ae23a27485f9d37f71f44305605/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "透视64起火灾，大火因这5项隐患而起",
-      "url": "https://www.news.cn/politics/20261224/d0071bb753154e3989da67ce98feca88/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "“十四五”期间洞庭湖越冬候鸟数量增长19.82%",
-      "url": "https://www.news.cn/local/20261224/e510080829724acca1a1f7afa464db24/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "俄扩大禁止入境名单以回应欧盟制裁、",
-      "url": "https://www.news.cn/world/20261224/4730957b208c4ea68fc48eb6079eb8cf/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "土耳其启动放弃俄制S-400防空系统进程",
-      "url": "https://www.news.cn/world/20261224/85972770bd3b4b51a81cfc450c8a0fad/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "“到此一游”怎样能走向“非买不可”",
-      "url": "https://www.news.cn/fortune/20261224/8b640a034b7b4ce086a2dc7a5f43c4ff/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "星空相册丨年度最大满月亮相天宇",
-      "url": "https://www.news.cn/photo/20261224/c8eb4a471e824d68972b2032dedf6e4f/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "未来学习中心里的新工科课堂",
-      "url": "https://www.news.cn/photo/20261224/8a7cbeb47a7b4eb095933a8c38408985/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "“林都”伊春开启冰雪秘境",
-      "url": "https://www.news.cn/photo/20261224/f62568b8f3f54a0a90fda4f974ba79e4/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "一块废砖的“绿色重生”",
-      "url": "https://www.news.cn/photo/20261224/f69f13c96fd8407a9d367a3c1717d300/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "特色产业多点开花 乡土风物赋能振兴",
-      "url": "https://www.news.cn/local/20261224/5b09b1ab70b7473098ca58ab4ea80a2f/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "列国鉴丨年终观察：“唐罗主义”逆流在拉美遇阻",
-      "url": "https://www.news.cn/world/20261224/bb95a7e5bfac4efc998dd1d05d13bf11/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "时政要闻",
-      "title": "杨瑞杰任北京市委常委",
-      "url": "https://www.news.cn/politics/20261224/04d0031b72394ed1a9e1b370707ea533/c.html",
+      "title": "平陆运河通航百日记",
+      "url": "https://www.news.cn/fortune/20261224/f83232f13e694115aeb987d0be70dc2f/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3555,6 +3707,14 @@
       "cat": "民生社会",
       "title": "体验不设限，探访伊利的两种生活方式",
       "url": "https://www.news.cn/food/20261224/6a7cca9d30e34d89a0a0af00ae81fb5a/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "民生社会",
+      "title": "开局之年“三农”探新丨四川鱼子酱走向世界餐桌",
+      "url": "https://www.news.cn/local/20261224/2ec07ae23a27485f9d37f71f44305605/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3587,6 +3747,22 @@
       "cat": "时政要闻",
       "title": "传播真善美 传递正能量——五位“中国好人”分享向上向善的故事",
       "url": "http://www.news.cn/politics/20261224/531568cb795e402c892bc2a1b167cfe2/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "新华社推出系列报道“看中国”",
+      "url": "http://www.news.cn/politics/20261224/95e6ffb2108f41b3b2eda5b09c3d698a/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "时政要闻",
+      "title": "透视64起火灾，大火因这5项隐患而起",
+      "url": "http://www.news.cn/politics/20261224/d0071bb753154e3989da67ce98feca88/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3657,8 +3833,24 @@
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
+      "title": "中俄经贸合作创造新历史的一年",
+      "url": "https://www.news.cn/world/20261224/1549476359db400e910291ba31f26a9f/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
       "title": "相知无远近，万里尚为邻——2026年“中非人文交流年”回望",
       "url": "https://www.news.cn/world/20261224/b3f82d08199643ce8285b3d15a140242/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "列国鉴丨年终观察：“唐罗主义”逆流在拉美遇阻",
+      "url": "https://www.news.cn/world/20261224/bb95a7e5bfac4efc998dd1d05d13bf11/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3673,24 +3865,8 @@
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "格鲁吉亚总理：中国是值得信赖的伙伴",
-      "url": "https://www.news.cn/world/20261224/0efe688d1d284f61bd2950b9dce7934c/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "俄罗斯扩大禁止入境名单以回应欧盟",
+      "title": "俄罗斯扩大禁止入境名单以回应欧盟制裁",
       "url": "https://www.news.cn/world/20261224/4730957b208c4ea68fc48eb6079eb8cf/c.html",
-      "time": "2026-12-24",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排",
-      "url": "https://www.news.cn/world/20261224/c8898c5fabf34bfe94713c97447885ee/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3705,8 +3881,32 @@
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
+      "title": "格鲁吉亚总理：中国是值得信赖的伙伴",
+      "url": "https://www.news.cn/world/20261224/0efe688d1d284f61bd2950b9dce7934c/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排",
+      "url": "https://www.news.cn/world/20261224/c8898c5fabf34bfe94713c97447885ee/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
       "title": "巴基斯坦总理下令对自杀式爆炸袭击展开调查",
       "url": "https://www.news.cn/world/20261224/2c6e2ba36d944e7e83ea9afb5e92ee55/c.html",
+      "time": "2026-12-24",
+      "summary": ""
+    },
+    {
+      "source": "新华网(news.cn)",
+      "cat": "国际风云",
+      "title": "外交部：对日本自卫队官员持刀侵闯中国使馆案判决强烈不满",
+      "url": "https://www.news.cn/world/20261224/642ccc7d6b96455bb74a82d81f665e5c/c.html",
       "time": "2026-12-24",
       "summary": ""
     },
@@ -3808,34 +4008,10 @@
     },
     {
       "source": "新华网(news.cn)",
-      "cat": "科技前沿",
-      "title": "在场丨这束光，比太阳亮万亿倍",
-      "url": "https://www.news.cn/tech/20261223/c67e7272f206428f9321a0ec3d2d9df7/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "月内三桥通车，湖北跨江越山再提速",
-      "url": "https://www.news.cn/local/20261223/4f913e5152e940158b78b154ed1099b1/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "蒸蒸日上的中国丨2000亿件，你贡献了多少？",
-      "url": "https://www.news.cn/comments/20261223/d134ee52bae24dfb966d81efb4009ae7/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "财经动态",
-      "title": "潮头之上——中国经济向新而行的“园区”答卷",
-      "url": "https://www.news.cn/fortune/20261223/73d44fcacd9047ab8cae145e4716e7ad/c.html",
-      "time": "2026-12-23",
+      "cat": "国际风云",
+      "title": "走笔天下丨巴库的风",
+      "url": "https://www.news.cn/world/20261224/10f1392930f74eb3bf47dde30713dd18/c.html",
+      "time": "2026-12-24",
       "summary": ""
     },
     {
@@ -3859,14 +4035,6 @@
       "cat": "民生社会",
       "title": "当眼见不再为“实”，如何防范AI诈骗？",
       "url": "https://www.news.cn/talking/20261223/3ee01f28fdf843d89508101ad3091583/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "民生社会",
-      "title": "浙江：遂昌味道共富工坊助力百姓增收",
-      "url": "https://www.news.cn/photo/20261223/250028b5b75246a2ae504e256e6757ef/c.html",
       "time": "2026-12-23",
       "summary": ""
     },
@@ -3947,14 +4115,6 @@
       "cat": "民生社会",
       "title": "王毅：中国中亚合作成色越来越足",
       "url": "https://www.news.cn/silkroad/20261223/49fe848cd4c24bb18236aac4cd34e827/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
-      "title": "列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘",
-      "url": "https://www.news.cn/world/20261223/0cc6b79d3d124ea088c755c6fcf4c485/c.html",
       "time": "2026-12-23",
       "summary": ""
     },
@@ -4129,18 +4289,34 @@
     {
       "source": "新华网(news.cn)",
       "cat": "国际风云",
-      "title": "玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困",
-      "url": "https://www.news.cn/world/20261223/e8611506e07644d69855b5afdde087be/c.html",
-      "time": "2026-12-23",
-      "summary": ""
-    },
-    {
-      "source": "新华网(news.cn)",
-      "cat": "国际风云",
       "title": "“引人入胜的中华文明——来自三星堆与金沙的宝藏”展览亮相巴黎",
       "url": "https://www.news.cn/world/20261223/0935c90fca3b4fe7b8fa9e00f5ac7c26/c.html",
       "time": "2026-12-23",
       "summary": ""
+    },
+    {
+      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
+      "time": "2026-12-25 17:19:36  +080",
+      "summary": "过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。 但相比人类，动物世界仍然缺少足够丰富的结构化数据",
+      "url": "https://36kr.com/p/4126212773829120?f=rss",
+      "source": "36氪",
+      "cat": "财经动态"
+    },
+    {
+      "title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
+      "time": "2026-12-25 15:58:45  +080",
+      "summary": "从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能",
+      "url": "https://36kr.com/p/4127277360454149?f=rss",
+      "source": "36氪",
+      "cat": "科技前沿"
+    },
+    {
+      "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+      "time": "2026-12-25 14:29:57  +080",
+      "summary": "引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情",
+      "url": "https://36kr.com/p/4121576025231369?f=rss",
+      "source": "36氪",
+      "cat": "科技前沿"
     },
     {
       "title": "最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌",
@@ -4199,44 +4375,92 @@
       "cat": "科技前沿"
     },
     {
-      "title": "海蓝之谜押注临床抗老，雅诗兰黛能否靠高端护肤重回增长？｜最前线",
-      "time": "2026-12-23 21:36:50  +080",
-      "summary": "36氪获悉，12月10日至13日，海蓝之谜在第二十一届中国医师协会皮肤科医师年会暨全国美容皮肤科学大会（CDA）上，公布了「奇迹夜间抗老」系列的最新临床研究结果。与过去围绕核心成分神奇活性精萃（Miracle Broth）的科研叙事不同，这",
-      "url": "https://36kr.com/p/4124850594042376?f=rss",
+      "title": "京东上线行业首个Computer Use语音支付",
+      "time": "2026-12-25 21:00:00  +080",
+      "summary": "12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资",
+      "url": "https://36kr.com/newsflashes/4127570968451846?f=rss",
       "source": "36氪",
       "cat": "民生社会"
     },
     {
-      "title": "在乌兰察布，揭开中国大模型公司的算力版图",
-      "time": "2026-12-23 18:43:12  +080",
-      "summary": "&nbsp; 文｜李炤锋 编辑 | 张雨忻 &nbsp; “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。” &nbsp; 谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）",
-      "url": "https://36kr.com/p/4124681232257033?f=rss",
+      "title": "大摩：到2035年全球Robotaxi车队规模将达到约240万辆",
+      "time": "2026-12-25 20:59:46  +080",
+      "summary": "摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速，投资者尚未充分认识到特斯拉无人驾驶出租车(Robotaxi)业务的扩张速度及规模潜力。与此同时，脑",
+      "url": "https://36kr.com/newsflashes/4127647106980356?f=rss",
       "source": "36氪",
-      "cat": "科技前沿"
+      "cat": "民生社会"
     },
     {
-      "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
-      "time": "2026-12-23 18:22:42  +080",
-      "summary": "12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进",
-      "url": "https://36kr.com/p/4124616297320454?f=rss",
-      "source": "36氪",
-      "cat": "科技前沿"
+      "title": "麦田怪圈的真相是什么？",
+      "time": "",
+      "summary": "知乎用户，飘渺星空里的一粒微尘 有时也会闪烁起亮光取乎其上，得乎其中；取乎其中，得乎其下；取乎其下，则无所得矣 查看知乎原文 麦田怪圈（crop circle）这个事情其实挺有趣的，在古早未解之谜系列里面，它和百慕大三角一直是霸榜前几名的，",
+      "url": "https://daily.zhihu.com/story/9794891",
+      "source": "知乎日报",
+      "cat": "民生社会"
     },
     {
-      "title": "印度银行疑遭数据泄露暂停资金转账",
-      "time": "2026-12-25 11:56:45  +080",
-      "summary": "在全球银行业艰难应对一波网络攻击之际，印度银行（Bank of India）在检测到疑似数据泄露攻击后，已暂时暂停资金转账及新增收款账户功能。该行在周四晚间向证券交易所提交的文件中表示，怀疑少数客户的登录凭证可能已被盗用。此次暂停服务的措施",
-      "url": "https://36kr.com/newsflashes/4127113302612739?f=rss",
-      "source": "36氪",
-      "cat": "国际风云"
+      "title": "明朝状元试卷 2460 字无一涂改，古代的状元放到如今，是什么水平？",
+      "time": "",
+      "summary": "宁南左侯，太极生二姨 查看知乎原文 虽然明代状元试卷迄今只留存这么一件，但清代进士的殿试卷留存至今的并不少，比如重庆图书馆就有 81 份，从顺治到光绪时期的都有，中国第一历史档案馆里的更多。 光绪十五年进士贺涛殿试卷，二甲第五十七名： 光绪",
+      "url": "https://daily.zhihu.com/story/9794904",
+      "source": "知乎日报",
+      "cat": "民生社会"
     },
     {
-      "title": "南方电网、许继电气等在广东成立新科技公司，注册资本3亿",
-      "time": "2026-12-25 11:52:39  +080",
-      "summary": "36氪获悉，天眼查App显示，近日，广东南数智网科技有限公司成立，法定代表人为程凌森，注册资本3亿人民币，经营范围包括工程和技术研究和试验发展、输配电及控制设备制造、智能输配电及控制设备销售等。股东信息显示，该公司由南方电网数字电网集团有限",
-      "url": "https://36kr.com/newsflashes/4127109274130953?f=rss",
-      "source": "36氪",
-      "cat": "科技前沿"
+      "title": "虎皮鹦鹉为什么在中国野外没有形成种群？",
+      "time": "",
+      "summary": "fyfyhff，一句话介绍 查看知乎原文 咋说呢，虎皮确实挺抽象的，既是世界范围内逃逸量最高的宠物鸟之一，又几乎次次都全军覆没，很少能够在原产地以外建立稳定种群。 本人水平有限，暂时也没看到什么相对全面的研究，这个回答就全当抛砖引玉了，希望",
+      "url": "https://daily.zhihu.com/story/9794900",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "瞎扯 · 如何正确地吐槽",
+      "time": "",
+      "summary": "瞎扯 · 曝多家槟榔企业暂停原果收购、代加工下料，槟榔行业进入倒计时了吗？ 知乎日报 查看知乎原文 Q：曝多家槟榔企业暂停原果收购、代加工下料，槟榔行业进入倒计时了吗？ @大黑蚊子 &nbsp;：我倒是觉得槟榔跟康复新液可以捆绑销售嚼食槟榔",
+      "url": "https://daily.zhihu.com/story/9794905",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "为什么人与人长相不同，动物却都长得一样？",
+      "time": "",
+      "summary": "免渡河，生态规划师，写知乎为摸鱼，以及安放我无处不在的表达欲。 查看知乎原文 这是三只东北虎的正脸照。 注意看额头这个位置。 是不是每一只都不一样！ 再看眼睛上部，是不是也各不相同。 这不是特意找的图片，只是在百度图片里搜东北虎，用前三张有",
+      "url": "https://daily.zhihu.com/story/9794878",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "如何看待 GPT-6.3 Astra 仅凭一段敲键盘的录音，就能推测出用户打了什么字？",
+      "time": "",
+      "summary": "知乎用户，(NULL) 查看知乎原文 这个事儿正好撞到我枪口上了，咱的专业就是音频开发。首先谢邀。可以说一开始看到这个我是不信的，因为从键盘录音或者类似的间接证据去还原输入内容，在传统算法里几乎是不可能的事情。甚至机器学习方面的传统算法, ",
+      "url": "https://daily.zhihu.com/story/9794888",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "有哪些翻译错误却成为经典？",
+      "time": "",
+      "summary": "赵学浩 查看知乎原文 小学课文《钓鱼的启示》，不但让钓鱼佬在淡水湖里钓到了翻车鱼，而且还让一位热爱汉诗的美国作家当上了建筑师…… 《钓鱼的启示》原题《CATCH OF A LIFETIME》（终生收获），最早发表在《明尼阿波利斯明星论坛报》",
+      "url": "https://daily.zhihu.com/story/9794887",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "古建筑上一排小动物和各种脊兽，都是什么？用来做什么的？",
+      "time": "",
+      "summary": "宁南左侯，太极生二姨 查看知乎原文 哎，说个不一样的脊兽吧。 一般脊兽长这样： 不同地区的古建脊兽其实本有差异，毕竟这玩意在古代有地域限制的情况，不同的窑口生产出来的脊兽不可能一样，而且官建和民建也不一样，但是由于现代工业化生产的原因，现在",
+      "url": "https://daily.zhihu.com/story/9794861",
+      "source": "知乎日报",
+      "cat": "民生社会"
+    },
+    {
+      "title": "为什么有的博物馆的玻璃一点也不反光？",
+      "time": "",
+      "summary": "螺旋真理，文物考古博物馆的专业知识普及者。公众号：螺旋真理纪录片《如果国宝会说话》文博专家、撰稿；青少年文博探索类节目《赢在博物馆》策划、嘉宾；天津博物馆藏品“鲜于璜碑”代言人。普及文物知识，弘扬津京文化。微信公众号：螺旋真理。反讲故事主义",
+      "url": "https://daily.zhihu.com/story/9794867",
+      "source": "知乎日报",
+      "cat": "民生社会"
     }
   ],
   "industry_intel": {
@@ -4335,52 +4559,51 @@
         ],
         "items": [
           {
-            "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-            "url": "https://www.qbitai.com/2026/12/519354.html",
-            "source": "量子位",
-            "summary": "17个Agent，自己把婚结了、娃养了"
+            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+            "url": "https://www.qbitai.com/2026/12/519501.html",
+            "source": "量子位"
           },
           {
-            "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-            "url": "https://www.qbitai.com/2026/12/519330.html",
+            "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+            "url": "https://www.qbitai.com/2026/12/519486.html",
             "source": "量子位",
-            "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会"
+            "summary": "Adam之父也差点丢饭碗"
           },
           {
-            "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-            "url": "https://www.qbitai.com/2026/12/519324.html",
+            "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+            "url": "https://www.qbitai.com/2026/12/519467.html",
             "source": "量子位",
-            "summary": "亮出中国版“AI联合科学家”"
+            "summary": "脏数据清洗、网页开发一句话搞定"
           },
           {
-            "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-            "url": "https://www.qbitai.com/2026/12/519301.html",
+            "title": "罕见，马斯克刚收购了一家德国公司",
+            "url": "https://www.qbitai.com/2026/12/519455.html",
             "source": "量子位",
-            "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进"
+            "summary": "“需要制造制造机器的机器”"
           },
           {
-            "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-            "url": "https://www.qbitai.com/2026/12/519293.html",
+            "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+            "url": "https://www.qbitai.com/2026/12/519436.html",
             "source": "量子位",
-            "summary": "售价20万元一台"
+            "summary": "模型、MCP、Agent三大网关合一"
+          },
+          {
+            "title": "本周看什么 | 最近值得一看的 10 部作品",
+            "url": "https://sspai.com/post/121577",
+            "source": "少数派",
+            "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文"
+          },
+          {
+            "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+            "url": "https://sspai.com/post/121353",
+            "source": "少数派",
+            "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文"
           },
           {
             "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
             "url": "https://sspai.com/post/119962",
             "source": "少数派",
             "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文"
-          },
-          {
-            "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-            "url": "https://sspai.com/post/121513",
-            "source": "少数派",
-            "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文"
-          },
-          {
-            "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-            "url": "https://sspai.com/post/121231",
-            "source": "少数派",
-            "summary": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
           }
         ],
         "live": true
@@ -4442,6 +4665,18 @@
         ],
         "items": [
           {
+            "title": "本周看什么 | 最近值得一看的 10 部作品",
+            "url": "https://sspai.com/post/121577",
+            "source": "少数派",
+            "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文"
+          },
+          {
+            "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+            "url": "https://sspai.com/post/121353",
+            "source": "少数派",
+            "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文"
+          },
+          {
             "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
             "url": "https://sspai.com/post/119962",
             "source": "少数派",
@@ -4458,18 +4693,6 @@
             "url": "https://sspai.com/post/121231",
             "source": "少数派",
             "summary": "我想了半天，觉得无论如何，得能自己上厕所。查看全文"
-          },
-          {
-            "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-            "url": "https://sspai.com/post/121329",
-            "source": "少数派",
-            "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文"
-          },
-          {
-            "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-            "url": "https://sspai.com/post/121024",
-            "source": "少数派",
-            "summary": "祝你能找到内心当中的平和与安宁。查看全文"
           }
         ],
         "live": true
